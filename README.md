@@ -37,7 +37,7 @@ Antes se llamaba MobiladorSteX.
 ## Novedades de la 1.14
 
 - **iPhone en Windows de 64 bits.** En Inicio eliges Android o iPhone, y LyXel te guía para conectarlo, tocar Confiar y encender el Modo desarrollador.
-- Modo **New** para iOS 27 o más nuevo, y modo **Legacy** para iOS 17.4 a 26 por cable USB. En Legacy, el botón **Preparar esta PC** deja lista la conexión con un solo permiso de Windows.
+- Modo **New** para iOS 27 o más nuevo, y modo **Legacy** por cable USB desde iOS 17.4 hasta el más nuevo, que suele verse más nítido. En Legacy, el botón **Preparar esta PC** deja lista la conexión con un solo permiso de Windows.
 - El audio del iPhone se escucha en la PC.
 - Mapeador con iPhone: hasta 5 dedos a la vez y el perfil de fábrica **LX Mapper**.
 - Interfaz nueva, más clara, con las pestañas arriba.
@@ -132,7 +132,7 @@ Todas las versiones: [Releases](https://github.com/sudoNks/Lyxel/releases)
 
 1. En Windows de 64 bits, instala **Dispositivos Apple** desde la Microsoft Store y activa el **Modo desarrollador** del iPhone.
 2. Conecta el iPhone por cable, desbloquéalo y toca **Confiar**. En Inicio elige **iPhone**.
-3. En Video y Audio usa **New** en iOS 27 o más nuevo, o **Legacy** en iOS 17.4 a 26 (pulsa **Preparar esta PC** si LyXel te lo pide). Pulsa **Iniciar**, o entra al **Mapeador** con el perfil **LX Mapper**.
+3. En Video y Audio usa **New** en iOS 27 o más nuevo, o **Legacy** desde iOS 17.4 hasta el más nuevo, que suele verse más nítido (pulsa **Preparar esta PC** si LyXel te lo pide). Pulsa **Iniciar**, o entra al **Mapeador** con el perfil **LX Mapper**.
 
 ### Con Android
 
@@ -236,7 +236,7 @@ bash ~/.local/opt/lyxel/instalar.sh --quitar-regla
 
 - **PC con Windows:** Windows 10 u 11. Para iPhone, de 64 bits; para Android, de 64 o 32 bits.
 - **PC con Linux:** x64 con sesión X11 (Ubuntu 22.04+, Linux Mint 21+, Debian 12+, Fedora, Arch y derivadas).
-- **iPhone:** iOS 17.4 o más nuevo, con el Modo desarrollador activado. Modo New en iOS 27 o más nuevo y modo Legacy en iOS 17.4 a 26 por cable USB. Requiere Dispositivos Apple de la Microsoft Store.
+- **iPhone:** iOS 17.4 o más nuevo, con el Modo desarrollador activado. Modo New en iOS 27 o más nuevo y modo Legacy por cable USB desde iOS 17.4 hasta el más nuevo. Requiere Dispositivos Apple de la Microsoft Store.
 - **Android:** Android 11 o superior (recomendado 13 o más) con la depuración USB activada. Cable USB para la primera conexión; después puedes conectarte sin cable.
 
 scrcpy y ADB vienen incluidos en las dos ediciones; lo que usa el iPhone viene en la de Windows.
