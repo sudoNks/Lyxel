@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LyXel Lambda · Temas personalizados de LyXel</title>
+  <meta name="description" content="LyXel Lambda: un tema personalizado para LyXel, de pago único. Tres planes, desde 6 USD. LyXel sigue siendo gratis.">
+  <link rel="canonical" href="https://sudonks.github.io/Lyxel/tienda/">
+  <meta name="theme-color" content="#0b0a0b">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="LyXel Lambda · Tu LyXel, con tu estilo">
+  <meta property="og:description" content="Un tema personalizado para LyXel, de pago único. Tres planes, desde 6 USD.">
+  <meta property="og:url" content="https://sudonks.github.io/Lyxel/tienda/">
+  <meta property="og:image" content="https://sudonks.github.io/Lyxel/assets/img/tienda/tema-estrellas.webp">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="../assets/img/marca/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/sections.css">
+  <style>
+    html { scroll-behavior: smooth; }
+    .nav-acciones { margin-left: auto; }
+    .tienda-hero { background: radial-gradient(760px 460px at 70% 10%, rgba(110, 27, 55, 0.32), transparent 70%); }
+    .tienda-hero-in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(32px, 5vw, 64px); align-items: center; }
+    .tienda-hero h1 { font-size: clamp(2.2rem, 5.4vw, 3.6rem); line-height: 1.05; }
+    .tienda-hero .hero-lead { margin-top: 18px; max-width: 520px; color: var(--texto-suave); font-size: 1.125rem; }
+    .tienda-botones { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .tienda-hero figure img { display: block; width: 100%; height: auto; border-radius: var(--radio-medio); }
+    .indice { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+    .indice a { padding: 8px 16px; border: 1px solid var(--borde-fuerte); border-radius: 999px; color: var(--texto-suave); font-size: 0.95rem; font-weight: 600; text-decoration: none; transition: color 0.2s, border-color 0.2s; }
+    .indice a:hover { color: var(--texto); border-color: var(--rosa); }
+    .apartado { scroll-margin-top: 90px; }
+    .planes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 8px; }
+    .plan { display: flex; flex-direction: column; padding: 0; }
+    .plan img { display: block; width: 100%; height: auto; border-bottom: 1px solid var(--borde); }
+    .plan-cuerpo { display: flex; flex-direction: column; flex: 1; padding: 22px 24px 24px; }
+    .plan-cabeza { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+    .plan h3 { font-size: 1.6rem; }
+    .precio { color: var(--rosa-claro); font-size: 1.35rem; font-weight: 800; white-space: nowrap; }
+    .precio-mxn { display: block; margin-top: 2px; color: var(--texto-tenue); font-size: 0.95rem; font-weight: 600; }
+    .plan-lema { margin-top: 6px; color: var(--texto-suave); }
+    .plan ul { list-style: none; margin: 18px 0 22px; padding: 0; }
+    .plan li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; padding: 6px 0; color: var(--texto); font-size: 1rem; }
+    .plan li .ico { width: 20px; height: 20px; margin-top: 2px; color: #6ee7a8; }
+    .plan li.sin { color: var(--texto-tenue); }
+    .plan li.sin .ico { color: var(--texto-tenue); }
+    .plan .btn { margin-top: auto; justify-content: center; }
+    .plan-pago { margin-top: 10px; color: var(--texto-tenue); font-size: 0.92rem; text-align: center; }
+    .plan-destacado { border-color: rgba(200, 80, 110, 0.45); }
+    .temas-img { margin-top: 8px; }
+    .temas-img img { display: block; width: 100%; height: auto; border-radius: var(--radio); border: 1px solid var(--borde); }
+    .como { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr); gap: clamp(28px, 5vw, 56px); align-items: start; }
+    .como .pasos { list-style: none; margin: 0; padding: 0; }
+    .pagos { display: grid; gap: 14px; }
+    .pagos .tarjeta h3 { font-size: 1.15rem; margin-bottom: 6px; }
+    .pagos .tarjeta p { color: var(--texto-suave); }
+    .tabla-precios { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 1rem; }
+    .tabla-precios th, .tabla-precios td { padding: 8px 6px; border-bottom: 1px solid var(--borde); text-align: left; }
+    .tabla-precios th { color: var(--texto-suave); font-weight: 600; }
+    ol.condiciones { max-width: 860px; margin: 8px 0 0; padding-left: 1.6em; list-style: decimal; color: var(--texto-suave); }
+    .condiciones li::marker { color: var(--rosa-claro); font-weight: 700; }
+    .condiciones li { padding: 6px 0 6px 6px; }
+    .condiciones-version { margin-top: 14px; color: var(--texto-tenue); font-size: 0.92rem; }
+    .apartado .acordeon { max-width: 860px; }
+    .apartado .acordeon details p { color: var(--texto-suave); }
+    .aviso-corto { max-width: 860px; color: var(--texto-suave); }
+    .aviso-corto + .enlace-flecha { margin-top: 14px; }
+    .tienda code { font-family: var(--mono); font-size: 0.9em; color: var(--rosa-claro); }
+    @media (max-width: 980px) {
+      .tienda-hero-in, .como { grid-template-columns: 1fr; }
+      .planes { grid-template-columns: 1fr; max-width: 560px; }
+    }
+  </style>
+</head>
+<body class="tienda">
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+      <symbol id="i-si" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+      <symbol id="i-no" viewBox="0 0 24 24"><path d="M7 12h10"/></symbol>
+      <symbol id="i-discord" viewBox="0 0 24 24"><path class="relleno" d="M20.3 4.4A18 18 0 0 0 15.9 3l-.3.6a13 13 0 0 1 3.9 1.6 15 15 0 0 0-13 0A13 13 0 0 1 10.4 3l-.3-.6a18 18 0 0 0-4.4 1.4C3 8 2.3 11.5 2.6 15a18 18 0 0 0 4.7 2.4l.7-1.2a11 11 0 0 1-1.8-.9l.4-.3a13 13 0 0 0 11.2 0l.4.3a11 11 0 0 1-1.8.9l.7 1.2A18 18 0 0 0 21.4 15c.4-4-.6-7.4-1.1-10.6zM9 13.2c-.7 0-1.3-.7-1.3-1.5S8.3 10.2 9 10.2s1.3.7 1.3 1.5-.6 1.5-1.3 1.5zm6 0c-.7 0-1.3-.7-1.3-1.5s.6-1.5 1.3-1.5 1.3.7 1.3 1.5-.6 1.5-1.3 1.5z"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="nav">
+    <div class="nav-in contenedor">
+      <a class="marca" href="../index.html">
+        <img src="../assets/img/marca/icono-64.png" width="32" height="32" alt="">
+        <span>LyXel</span>
+      </a>
+      <div class="nav-acciones">
+        <a class="btn btn-primario btn-chico" href="https://discord.gg/CU5quVNyun" target="_blank" rel="noopener">Pedir en Discord</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="seccion tienda-hero" aria-labelledby="tienda-titulo">
+      <div class="contenedor tienda-hero-in">
+        <div>
+          <p class="etiqueta">LyXel Lambda</p>
+          <h1 id="tienda-titulo">Tu LyXel, con tu estilo.</h1>
+          <p class="hero-lead">Un tema hecho para ti, de pago único. LyXel sigue siendo gratis y conserva todas sus funciones y actualizaciones.</p>
+          <div class="tienda-botones">
+            <a class="btn btn-primario btn-grande" href="https://discord.gg/CU5quVNyun" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-discord"/></svg>Pedir en Discord</a>
+            <a class="btn btn-secundario btn-grande" href="#planes">Ver planes</a>
+          </div>
+          <nav class="indice" aria-label="En esta página">
+            <a href="#planes">Planes</a>
+            <a href="#temas">Temas</a>
+            <a href="#como">Cómo pedir</a>
+            <a href="#condiciones">Condiciones</a>
+            <a href="#preguntas">Preguntas</a>
+          </nav>
+        </div>
+        <figure class="ventana">
+          <img src="../assets/img/tienda/tema-estrellas.webp" width="1280" height="838" alt="LyXel con un tema Override: fondo de estrellas, cuadros translúcidos y botones blancos" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <section class="seccion seccion-alterna apartado" id="planes" aria-labelledby="planes-titulo">
+      <div class="contenedor">
+        <header class="encabezado encabezado-centro">
+          <p class="etiqueta">Planes</p>
+          <h2 id="planes-titulo">Elige cuánto cambia.</h2>
+          <p>Los tres funcionan en LyXel para Windows y conservan sus actualizaciones gratis.</p>
+        </header>
+        <div class="planes">
+          <article class="tarjeta plan">
+            <img src="../assets/img/tienda/plan-template.webp" width="552" height="361" alt="Tema Template en LyXel con colores cálidos y la mascota de LyXel" loading="lazy" decoding="async">
+            <div class="plan-cuerpo">
+              <div class="plan-cabeza">
+                <h3>Template</h3>
+                <p class="precio">6 USD<span class="precio-mxn">$99 MXN</span></p>
+              </div>
+              <p class="plan-lema">Un tema ya listo, con tu nombre.</p>
+              <ul>
+                <li><svg class="ico ico-trazo" aria-hidden="true"><use href="#i-si"/></svg>Eliges uno de seis temas</li>
+                <li><svg class="ico ico-trazo" aria-hidden="true"><use href="#i-si"/></svg>Tu nombre en «Edición de ___» y tu frase</li>
+                <li><svg class="ico ico-trazo" aria-hidden="true"><use href="#i-si"/></svg>Las mascotas de LyXel</li>
+                <li class="sin"><svg class="ico ico-trazo" aria-hidden="true"><use href="#i-no"/></svg>Sin cambios de color ni de letra</li>
+                <li class="sin"><svg class="ico ico-trazo" aria-hidden="true"><use href="#i-no"/></svg>Sin imágenes tuyas</li>
+              </ul>
+              <a class="btn btn-secundario" href="https://discord.gg/CU5quVNyun" target="_blank" rel="noopener">Pedir Template</a>
+              <p class="plan-pago">Se paga completo.</p>
+            </div>
+          </article>
+          <article class="tarjeta plan plan-destacado">
+            <img src="../assets/img/tienda/plan-instance.webp" width="552" height="361" alt="Tema Instance en LyXel en morado con letra cursiva y un espacio para tu personaje" loading="lazy" decoding="async">
+            <div class="plan-cuerpo">
+              <div class="plan-cabeza">
+                <h3>Instance</h3>
+                <p class="precio">9 USD<span class="precio-mxn">$149 MXN</span></p>
+              </div>
+              <p class="plan-lema">Tus colores y tu personaje.</p>
+              <ul>
+                <li><svg class="ico ico-trazo" aria-hidden="true"><use href="#i-si"/></svg>Tus 5 colores: fondo, cuadros, botones, letra y bordes</li>
+                <li><svg class="ico ico-trazo" aria-hidden="true"><use href="#i-si"/></svg>Una letra de seis a elegir</li>
+                <li><svg class="ico ico-trazo" aria-hidden="true"><use href="#i-si"/></svg>Acabado liso, metálico o neón</li>
+                <li><svg class="ico ico-trazo" aria-hidden="true"><use href="#i-si"/></svg>Pones tu personaje en cada sección</li>
+                <li><svg class="ico ico-trazo" aria-hidden="true"><use href="#i-si"/></svg>Tu nombre y tu frase</li>
+                <li><svg class="ico ico-trazo" aria-hidden="true"><use href="#i-si"/></svg>1 ronda de ajustes</li>
+              </ul>
+              <a class="btn btn-primario" href="https://discord.gg/CU5quVNyun" target="_blank" rel="noopener">Pedir Instance</a>
+              <p class="plan-pago">La mitad para empezar, o todo si prefieres.</p>
+            </div>
+          </article>
+          <article class="tarjeta plan">
+            <img src="../assets/img/tienda/plan-override.webp" width="552" height="361" alt="Tema Override en LyXel con fondo de estrellas y cuadros translúcidos" loading="lazy" decoding="async">
+            <div class="plan-cuerpo">
+              <div class="plan-cabeza">
+                <h3>Override</h3>
+                <p class="precio">18 USD<span class="precio-mxn">$299 MXN</span></p>
+              </div>
+              <p class="plan-lema">Todo, con fondo a tu gusto.</p>
+              <ul>
+                <li><svg class="ico ico-trazo" aria-hidden="true"><use href="#i-si"/></svg>Todo lo de Instance</li>
+                <li><svg class="ico ico-trazo" aria-hidden="true"><use href="#i-si"/></svg>Personajes animados (GIF)</li>
+                <li><svg class="ico ico-trazo" aria-hidden="true"><use href="#i-si"/></svg>Foto o efecto de fondo</li>
+                <li><svg class="ico ico-trazo" aria-hidden="true"><use href="#i-si"/></svg>Cuadros translúcidos</li>
+                <li><svg class="ico ico-trazo" aria-hidden="true"><use href="#i-si"/></svg>Letra y forma de botones a tu gusto</li>
+                <li><svg class="ico ico-trazo" aria-hidden="true"><use href="#i-si"/></svg>2 rondas de ajustes</li>
+              </ul>
+              <a class="btn btn-secundario" href="https://discord.gg/CU5quVNyun" target="_blank" rel="noopener">Pedir Override</a>
+              <p class="plan-pago">La mitad para empezar, o todo si prefieres.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion apartado" id="temas" aria-labelledby="temas-titulo">
+      <div class="contenedor">
+        <header class="encabezado">
+          <p class="etiqueta">Template</p>
+          <h2 id="temas-titulo">Los seis temas para elegir.</h2>
+          <p>Dos sombríos, dos pastel y dos metálicos. Lleva tu nombre y tu frase.</p>
+        </header>
+        <figure class="temas-img">
+          <img src="../assets/img/tienda/seis-temas.webp" width="1600" height="1831" alt="Los seis temas de Template: Eclipse, Niebla, Algodón, Sorbete, Cobre y Cromo" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </section>
+
+    <section class="seccion seccion-alterna apartado" id="como" aria-labelledby="como-titulo">
+      <div class="contenedor">
+        <header class="encabezado">
+          <p class="etiqueta">Cómo pedir</p>
+          <h2 id="como-titulo">Todo pasa en Discord.</h2>
+        </header>
+        <div class="como">
+          <ol class="pasos">
+            <li><span>1</span><div><strong>Abre tu pedido</strong>Entra al Discord de LyXel, ve al canal «【λ】pedir-lambda» y elige tu plan. El bot abre un hilo privado solo para ti.</div></li>
+            <li><span>2</span><div><strong>Llena tu hoja de pedido</strong>El bot te da el enlace con tu número de pedido. Ahí eliges lo de tu tema y aceptas las condiciones.</div></li>
+            <li><span>3</span><div><strong>Paga</strong>Con tarjeta por Mercado Pago o con Binance Pay.</div></li>
+            <li><span>4</span><div><strong>Revisa tu muestra</strong>En máximo 5 días hábiles te mando una imagen de cómo queda.</div></li>
+            <li><span>5</span><div><strong>Recibe tu tema</strong>Pagas lo que falte y te llega tu archivo <code>.lyxtema</code>, listo para tu LyXel.</div></li>
+          </ol>
+          <div class="pagos">
+            <div class="tarjeta">
+              <h3>Precios</h3>
+              <table class="tabla-precios">
+                <thead><tr><th>Plan</th><th>Completo</th><th>Mitad</th></tr></thead>
+                <tbody>
+                  <tr><td>Template</td><td>$99 MXN<br>6 USD</td><td>No aplica</td></tr>
+                  <tr><td>Instance</td><td>$149 MXN<br>9 USD</td><td>$74.50 MXN<br>4.5 USD</td></tr>
+                  <tr><td>Override</td><td>$299 MXN<br>18 USD</td><td>$149.50 MXN<br>9 USD</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="tarjeta">
+              <h3>Lo que necesitas</h3>
+              <p>LyXel 1.14 o más nuevo para Windows. Tu tema funciona en la computadora cuyo código de equipo pones en tu hoja de pedido; lo encuentras en LyXel, en Información → Tema.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion apartado" id="condiciones" aria-labelledby="condiciones-titulo">
+      <div class="contenedor">
+        <header class="encabezado">
+          <p class="etiqueta">Condiciones</p>
+          <h2 id="condiciones-titulo">Lo que aceptas al pedir.</h2>
+        </header>
+        <ol class="condiciones">
+          <li>LyXel Lambda es un tema hecho para ti. LyXel sigue siendo gratis y funciona igual.</li>
+          <li>Llenas la hoja de pedido. Se trabaja solo sobre lo que pongas ahí; algo nuevo es otro pedido.</li>
+          <li>Pagas la mitad para empezar, o todo si prefieres. En máximo 5 días hábiles te mando una imagen de cómo queda.</li>
+          <li>Si te gusta, pagas lo que falte y te llega tu tema. (El plan de $99 se paga completo: es un tema ya hecho.)</li>
+          <li>Si cancelas antes de que empiece, te regreso todo. Si cancelas después de ver la muestra, la mitad no se regresa y no debes nada más; si pagaste todo, te regreso la otra mitad.</li>
+          <li>Si no te entrego a tiempo o tu tema no funciona, te regreso todo.</li>
+          <li>Tienes 7 días para pedir ajustes, todos juntos en un mensaje. Un ajuste es afinar lo que pediste (más oscuro, otra letra). Cambiar de idea es otro pedido.</li>
+          <li>Después, cada cambio cuesta $50 (3 USD).</li>
+          <li>No se puede: mover botones, cambiar funciones ni quitar el nombre o el logo de LyXel.</li>
+          <li>Tus imágenes las pones tú desde la app. No vendo personajes de series ni de juegos.</li>
+          <li>El tema es para ti: puedes enseñarlo en tus videos, pero no venderlo ni repartirlo.</li>
+          <li>Las actualizaciones de LyXel son gratis. Si una descompone tu tema, lo arreglo gratis durante un año.</li>
+        </ol>
+        <p class="condiciones-version">Versión del 13 de diciembre de 2026.</p>
+      </div>
+    </section>
+
+    <section class="seccion seccion-alterna apartado" id="preguntas" aria-labelledby="preguntas-titulo">
+      <div class="contenedor">
+        <header class="encabezado">
+          <p class="etiqueta">Preguntas</p>
+          <h2 id="preguntas-titulo">Preguntas frecuentes.</h2>
+        </header>
+        <div class="acordeon">
+          <details>
+            <summary>¿Qué es una ronda de ajustes?</summary>
+            <p>Si algo no te convence, me mandas en un solo mensaje todo lo que quieras cambiar: otro color, otra letra, más transparencia. Tienes siete días desde la entrega.</p>
+          </details>
+          <details>
+            <summary>¿Pierdo mi tema cuando LyXel se actualiza?</summary>
+            <p>No. Actualizas como siempre y tu tema sigue puesto. Si una actualización lo descompone, lo arreglo gratis durante un año.</p>
+          </details>
+          <details>
+            <summary>¿Quién pone los personajes?</summary>
+            <p>Tú, desde LyXel. Eliges la imagen, la figura y la sección, y puedes cambiarlos cuando quieras.</p>
+          </details>
+          <details>
+            <summary>¿Cuánto tarda?</summary>
+            <p>La muestra llega en máximo 5 días hábiles después de tu pago. Cuando la apruebas y pagas lo que falte, te llega tu tema.</p>
+          </details>
+          <details>
+            <summary>¿Cómo pago?</summary>
+            <p>Con tarjeta de crédito o débito por Mercado Pago, o con Binance Pay. El bot te manda el enlace o el código del monto exacto en tu hilo.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion apartado" id="privacidad" aria-labelledby="privacidad-titulo">
+      <div class="contenedor">
+        <header class="encabezado">
+          <p class="etiqueta">Privacidad</p>
+          <h2 id="privacidad-titulo">Tus datos.</h2>
+        </header>
+        <p class="aviso-corto">Daniel Alejandro Méndez Sánchez es responsable de los datos que das al pedir: tu ID y usuario de Discord, correo, nombre, país, lo que pidas para tu tema, el código de tu equipo y los datos de tus pagos (no los de tu tarjeta). Los usamos solo para hacer, cobrar y entregar tu tema, y para la garantía; no para publicidad. Para limitar su uso o pedir que se borren, escribe a danmendezsa@gmail.com.</p>
+        <a class="enlace-flecha" href="privacidad.html">Aviso de privacidad completo<svg class="ico ico-trazo" aria-hidden="true"><use href="#i-flecha"/></svg></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-in">
+      <div class="pie-marca">
+        <img src="../assets/img/marca/icono-64.png" width="28" height="28" alt="">
+        <span>LyXel</span>
+      </div>
+      <nav class="pie-enlaces" aria-label="Enlaces">
+        <a href="../index.html">LyXel</a>
+        <a href="https://discord.gg/CU5quVNyun" target="_blank" rel="noopener">Discord</a>
+        <a href="#condiciones">Condiciones</a>
+        <a href="privacidad.html">Aviso de privacidad</a>
+        <a href="../privacidad.html">Privacidad de LyXel</a>
+      </nav>
+      <p class="pie-autor">© 2026 @nks_array</p>
+    </div>
+  </footer>
+</body>
+</html>
