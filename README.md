@@ -293,7 +293,7 @@ Comparte tus perfiles, reporta errores y propón ideas en [Discord](https://disc
 
 ## Créditos y licencias
 
-LyXel incluye componentes de otros autores, cada uno con su licencia: [scrcpy](https://github.com/Genymobile/scrcpy) de Genymobile (Apache 2.0, versión modificada), Android SDK Platform-Tools de Google (Apache 2.0), FFmpeg y libusb (LGPL 2.1 o posterior), SDL3 y zlib (zlib), dav1d (BSD 2-Clause), winpthreads, WPF-UI con Fluent UI System Icons, CommunityToolkit.Mvvm, ini-parser, .NET y, en la edición para Linux, Avalonia (MIT); para iPhone en Windows, [pymobiledevice3](https://github.com/doronz88/pymobiledevice3) (GPL 3.0), Python (licencia PSF) y quicktime_video_hack (MIT); y la fuente Inter (SIL Open Font License 1.1).
+LyXel incluye componentes de otros autores, cada uno con su licencia: [scrcpy](https://github.com/Genymobile/scrcpy) de Genymobile (Apache 2.0, versión modificada), Android SDK Platform-Tools de Google (Apache 2.0), FFmpeg y libusb (LGPL 2.1 o posterior), SDL3 y zlib (zlib), dav1d (BSD 2-Clause), winpthreads, WPF-UI con Fluent UI System Icons, los iconos Lucide (ISC), CommunityToolkit.Mvvm, ini-parser, .NET y, en la edición para Linux, Avalonia (MIT); para iPhone en Windows, [pymobiledevice3](https://github.com/doronz88/pymobiledevice3) (GPL 3.0), Python (licencia PSF) y quicktime_video_hack (MIT); y las fuentes Inter, Cormorant Garamond y Great Vibes (SIL Open Font License 1.1).
 
 El robot de Android se reproduce o modifica a partir de trabajo creado y compartido por Google, y se usa según los términos de la licencia [Creative Commons Atribución 3.0](https://creativecommons.org/licenses/by/3.0/deed.es).
 
