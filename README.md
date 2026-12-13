@@ -48,7 +48,7 @@ Antes se llamaba MobiladorSteX.
   <img src="docs/assets/img/capturas/iphone-13-mini-espejo.webp" width="820" alt="Free Fire en un iPhone 13 mini, en la pantalla de la PC con LyXel 1.14.0">
 </p>
 
-Notas completas: [LyXel 1.14.0](https://github.com/sudoNks/Lyxel/releases/tag/v1.14.0).
+Notas completas: [LyXel 1.14.1](https://github.com/sudoNks/Lyxel/releases/tag/v1.14.1).
 
 ### Video de la 1.12
 
@@ -119,10 +119,10 @@ También trae optimización del teléfono Android (caché, procesos y ajustes pa
 
 | Plataforma | Archivo |
 |---|---|
-| Windows 10 y 11 (iPhone: 64 bits · Android: 64 y 32 bits) | [LyXel_Setup_v1.14.0.exe](https://github.com/sudoNks/Lyxel/releases/download/v1.14.0/LyXel_Setup_v1.14.0.exe) · [.zip](https://github.com/sudoNks/Lyxel/releases/download/v1.14.0/LyXel_Setup_v1.14.0.zip) |
+| Windows 10 y 11 (iPhone: 64 bits · Android: 64 y 32 bits) | [LyXel_Setup_v1.14.1.exe](https://github.com/sudoNks/Lyxel/releases/download/v1.14.1/LyXel_Setup_v1.14.1.exe) · [.zip](https://github.com/sudoNks/Lyxel/releases/download/v1.14.1/LyXel_Setup_v1.14.1.zip) |
 | Linux x64 (sesión X11), para Android | [lyxel-v2.1.1-linux-x64.tar.gz](https://github.com/sudoNks/Lyxel/releases/download/linux-v2.1.1/lyxel-v2.1.1-linux-x64.tar.gz) |
 
-Para Android en un equipo de 32 bits, activa **Compatibilidad x86** en Inicio después de instalar. Los hashes SHA-256 están en [SHA256SUMS.txt](https://github.com/sudoNks/Lyxel/releases/download/v1.14.0/SHA256SUMS.txt) para Windows y en [SHA256SUMS.txt](https://github.com/sudoNks/Lyxel/releases/download/linux-v2.1.1/SHA256SUMS.txt) para Linux.
+Para Android en un equipo de 32 bits, activa **Compatibilidad x86** en Inicio después de instalar. Los hashes SHA-256 están en [SHA256SUMS.txt](https://github.com/sudoNks/Lyxel/releases/download/v1.14.1/SHA256SUMS.txt) para Windows y en [SHA256SUMS.txt](https://github.com/sudoNks/Lyxel/releases/download/linux-v2.1.1/SHA256SUMS.txt) para Linux.
 
 Todas las versiones: [Releases](https://github.com/sudoNks/Lyxel/releases)
 
@@ -245,6 +245,7 @@ scrcpy y ADB vienen incluidos en las dos ediciones; lo que usa el iPhone viene e
 
 | Versión | Qué trae | Enlace |
 |---|---|---|
+| 1.14.1 | Mapeador con iPhone: la cámara gira sin trabarse, se apoya siempre en el mismo punto y la mira ya no se frena al disparar | [Descargar](https://github.com/sudoNks/Lyxel/releases/tag/v1.14.1) |
 | 1.14.0 | iPhone en Windows de 64 bits (modos New y Legacy, audio en la PC y Mapeador de hasta 5 dedos), interfaz nueva y Mapeador de Android mejorado | [Descargar](https://github.com/sudoNks/Lyxel/releases/tag/v1.14.0) |
 | 1.12.0 | Te pregunta cómo vas a jugar al crear tus perfiles, lee bien el refresco del teléfono y avisa al apagar la pantalla | [Descargar](https://github.com/sudoNks/Lyxel/releases/tag/v1.12.0) |
 | 1.11.0 | Tres perfiles a tu medida, chat en el Mapeador, joystick más firme, avisos más claros y navegación nueva | [Descargar](https://github.com/sudoNks/Lyxel/releases/tag/v1.11.0) |
