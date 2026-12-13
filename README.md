@@ -21,7 +21,8 @@
   <a href="https://youtu.be/H6eybZFNbWQ">Video</a> ·
   <a href="https://discord.gg/CU5quVNyun">Discord</a> ·
   <a href="https://www.youtube.com/@Nks_v1">YouTube</a> ·
-  <a href="https://ko-fi.com/nks_array">Ko-fi</a>
+  <a href="https://ko-fi.com/nks_array">Ko-fi</a> ·
+  <a href="https://link.mercadopago.com.mx/lyxelstore">Mercado Pago</a>
 </p>
 
 <p align="center">
