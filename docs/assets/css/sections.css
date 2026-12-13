@@ -756,6 +756,29 @@
   margin-top: 26px;
 }
 
+.lambda-in {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 52px);
+  padding: clamp(28px, 5vw, 56px);
+  border: 1px solid rgba(200, 80, 110, 0.26);
+  border-radius: 28px;
+  background:
+    radial-gradient(600px 320px at 100% 50%, rgba(154, 53, 82, 0.42), transparent 70%),
+    linear-gradient(225deg, #2a0a16, #141213 62%);
+}
+
+.lambda h2 { margin-bottom: 14px; }
+
+.lambda-img {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  border: 1px solid var(--borde);
+  box-shadow: 0 24px 40px rgba(0, 0, 0, 0.5);
+}
+
 .seccion-creditos {
   padding: clamp(44px, 6vw, 64px) 0;
   border-top: 1px solid var(--borde);
@@ -784,6 +807,8 @@
   .importar-guia { grid-template-columns: 1fr; }
 
   .novedades { grid-template-columns: 1fr; }
+
+  .lambda-in { grid-template-columns: 1fr; }
 
   .novedades-visual { min-height: 280px; }
 
