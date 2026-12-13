@@ -4,7 +4,7 @@
 
 <h1 align="center">LyXel</h1>
 
-<p align="center">Muestra y controla tu Android desde la PC. Juega con teclado y mouse.</p>
+<p align="center">Muestra y controla tu Android o tu iPhone desde la PC. Juega con teclado y mouse.</p>
 
 <p align="center">
   <a href="https://github.com/sudoNks/Lyxel/releases/latest"><img src="https://img.shields.io/github/v/release/sudoNks/Lyxel?label=versi%C3%B3n&color=6d1a36" alt="Versión"></a>
@@ -12,6 +12,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/licencia-freeware-6d1a36" alt="Licencia freeware"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-6d1a36" alt="Windows 10 y 11">
   <img src="https://img.shields.io/badge/Linux-x64%20%7C%20X11-6d1a36" alt="Linux x64 con X11">
+  <img src="https://img.shields.io/badge/iPhone-iOS%2017.4%2B-6d1a36" alt="iPhone con iOS 17.4 o más nuevo">
 </p>
 
 <p align="center">
@@ -24,26 +25,32 @@
 </p>
 
 <p align="center">
-  <img src="docs/assets/img/capturas/inicio.webp" width="820" alt="Pantalla de Inicio de LyXel con el teléfono conectado">
+  <img src="docs/assets/img/capturas/iphone-inicio.webp" width="820" alt="Inicio de LyXel 1.14.0 con un iPhone conectado">
 </p>
 
 ## Qué es LyXel
 
-LyXel es una aplicación gratuita para Windows y Linux que muestra la pantalla de tu teléfono Android en la computadora y te deja usarlo con el teclado y el mouse. Usa [scrcpy](https://github.com/Genymobile/scrcpy) como motor y le agrega una interfaz, un Mapeador para juegos, perfiles y herramientas para el teléfono, sin escribir comandos.
+LyXel es una aplicación gratuita para Windows y Linux que muestra la pantalla de tu teléfono en la computadora y te deja usarlo con el teclado y el mouse. Funciona con Android en Windows y Linux, y desde la 1.14.0 también con iPhone en Windows de 64 bits. Usa [scrcpy](https://github.com/Genymobile/scrcpy) como motor y le agrega una interfaz, un Mapeador para juegos, perfiles y herramientas para el teléfono, sin escribir comandos.
 
 Antes se llamaba MobiladorSteX.
 
-## Novedades de la 1.12
+## Novedades de la 1.14
 
-- Al crear tus perfiles, LyXel te pregunta cómo vas a jugar: normal sin Mapeador, normal con Mapeador o con pantalla dedicada.
-- También te pregunta si apagar la pantalla del teléfono y dónde escuchar el juego; tus respuestas van igual en los tres perfiles.
-- Con la pantalla dedicada, los perfiles nuevos respetan dónde eliges escuchar el juego.
-- El botón para apagar la pantalla del teléfono avisa que la cámara puede sentirse menos fluida.
-- LyXel lee bien el refresco de la pantalla del teléfono, también al cambiar de teléfono.
-- Benchmarks guarda los FPS que pide tu perfil y si la pantalla iba apagada.
-- LyXel para Linux 2.1.1 trae lo mismo que la 1.12 de Windows y ya funciona en Ubuntu, Linux Mint, Debian y Fedora.
+- **iPhone en Windows de 64 bits.** En Inicio eliges Android o iPhone, y LyXel te guía para conectarlo, tocar Confiar y encender el Modo desarrollador.
+- Modo **New** para iOS 27 o más nuevo, y modo **Legacy** para iOS 17.4 a 26 por cable USB. En Legacy, el botón **Preparar esta PC** deja lista la conexión con un solo permiso de Windows.
+- El audio del iPhone se escucha en la PC.
+- Mapeador con iPhone: hasta 5 dedos a la vez y el perfil de fábrica **LX Mapper**.
+- Interfaz nueva, más clara, con las pestañas arriba.
+- En Android, la cámara del Mapeador gira lo mismo en cualquier resolución, y hay tecla para caminar, toques contados y más opciones en la barra lateral.
+- scrcpy 5.1 con FFmpeg 9.1.
 
-### Video
+<p align="center">
+  <img src="docs/assets/img/capturas/iphone-13-mini-espejo.webp" width="820" alt="Free Fire en un iPhone 13 mini, en la pantalla de la PC con LyXel 1.14.0">
+</p>
+
+Notas completas: [LyXel 1.14.0](https://github.com/sudoNks/Lyxel/releases/tag/v1.14.0).
+
+### Video de la 1.12
 
 <p align="center">
   <a href="https://youtu.be/H6eybZFNbWQ"><img src="docs/assets/img/video/portada-1.12.0.jpg" width="820" alt="Video de LyXel 1.12: perfiles, chat en el Mapeador y LyXel para Linux 2.1.1"></a>
@@ -54,7 +61,7 @@ Cómo LyXel arma tus perfiles, la pantalla dedicada, el joystick y la sensibilid
 ## Mapeador
 
 <p align="center">
-  <img src="docs/assets/img/capturas/mapeador-en-juego.webp" width="820" alt="Free Fire MAX en la ventana de LyXel con los controles del Mapeador">
+  <img src="docs/assets/img/capturas/iphone-mapeador-juego.webp" width="820" alt="Free Fire en un iPhone dentro de LyXel con los controles del perfil LX Mapper y la barra lateral">
 </p>
 
 Pon controles encima del juego y úsalos con el teclado y el mouse. El juego corre en tu teléfono, con tu cuenta; la PC solo lo muestra y le manda tus teclas.
@@ -64,12 +71,13 @@ Pon controles encima del juego y úsalos con el teclado y el mouse. El juego cor
 - FPS y latencia en pantalla.
 - Perfiles que se ajustan solos a cualquier resolución.
 - Barra flotante para ocultar los controles, pasar a pantalla completa o jugar mirando el teléfono.
+- Con iPhone: hasta 5 dedos a la vez, perfiles aparte y el perfil de fábrica LX Mapper.
 
 <p align="center">
   <img src="docs/assets/img/capturas/editor-controles.webp" width="820" alt="Editor de controles con la lista de controles para agregar">
 </p>
 
-### Importar desde BlueStacks o MSI
+### Importar desde BlueStacks o MSI (Android)
 
 1. Durante la sesión, pulsa **Controles** en la barra flotante.
 2. En **Perfil de controles**, pulsa **Importar**.
@@ -81,22 +89,23 @@ BlueStacks y MSI guardan los esquemas en la carpeta `Engine\UserData\InputMapper
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/assets/img/capturas/perfiles.webp" alt="Página de Perfiles"><br><b>Perfiles.</b> Seis listos, de gama baja a máxima calidad, y los tuyos.</td>
-    <td width="50%"><img src="docs/assets/img/capturas/optimizacion.webp" alt="Página de Optimización"><br><b>Optimización.</b> Limpia caché, libera procesos y prepara el teléfono para jugar.</td>
+    <td width="50%"><img src="docs/assets/img/capturas/iphone-video-audio.webp" alt="Video y Audio con iPhone"><br><b>iPhone.</b> Modos New y Legacy, aceleración por hardware y audio en la PC.</td>
+    <td width="50%"><img src="docs/assets/img/capturas/lyxel-perfiles.webp" alt="Página de Perfiles"><br><b>Perfiles.</b> Listos de gama baja a máxima calidad, y los tuyos.</td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/assets/img/capturas/controles.webp" alt="Página de Controles"><br><b>Controles.</b> Teclado, mouse y gamepad, con modo UHID.</td>
-    <td width="50%"><img src="docs/assets/img/capturas/conexion.webp" alt="Página de Conexión"><br><b>Conexión.</b> Por cable o sin cable, y reconexión en un clic.</td>
+    <td width="50%"><img src="docs/assets/img/capturas/lyxel-controles.webp" alt="Página de Controles"><br><b>Controles.</b> Teclado, mouse y gamepad en Android, con modo UHID.</td>
+    <td width="50%"><img src="docs/assets/img/capturas/android-conexion.webp" alt="Página de Conexión"><br><b>Conexión.</b> Android por cable o sin cable, y reconexión en un clic.</td>
   </tr>
 </table>
 
-También trae tecla de atajos (MOD) a tu gusto, pantalla virtual con la resolución y el DPI que elijas, aceleración por hardware activada de fábrica y un modo de compatibilidad para equipos de 32 bits.
+También trae optimización del teléfono Android (caché, procesos y ajustes para jugar), tecla de atajos (MOD) a tu gusto, pantalla virtual con la resolución y el DPI que elijas, aceleración por hardware activada de fábrica y un modo de compatibilidad para equipos de 32 bits.
 
 ## scrcpy y LyXel
 
 | | scrcpy | LyXel |
 |---|---|---|
 | Cómo se usa | Comandos en la terminal | Interfaz gráfica en cuatro idiomas |
+| iPhone | No lo admite | Espejo, audio y Mapeador en Windows de 64 bits |
 | Mapeador para juegos | No incluye | Editor de controles al estilo emulador |
 | Controles de BlueStacks o MSI | No los lee | Los importa |
 | Tecla de atajos (MOD) | Solo Ctrl, Alt o Super, con un comando | Cualquier tecla, desde la aplicación |
@@ -110,14 +119,22 @@ También trae tecla de atajos (MOD) a tu gusto, pantalla virtual con la resoluci
 
 | Plataforma | Archivo |
 |---|---|
-| Windows 10 y 11, 64 y 32 bits | [LyXel_Setup_v1.12.0.exe](https://github.com/sudoNks/Lyxel/releases/download/v1.12.0/LyXel_Setup_v1.12.0.exe) · [.zip](https://github.com/sudoNks/Lyxel/releases/download/v1.12.0/LyXel_Setup_v1.12.0.zip) |
-| Linux x64 (sesión X11) | [lyxel-v2.1.1-linux-x64.tar.gz](https://github.com/sudoNks/Lyxel/releases/download/linux-v2.1.1/lyxel-v2.1.1-linux-x64.tar.gz) |
+| Windows 10 y 11 (iPhone: 64 bits · Android: 64 y 32 bits) | [LyXel_Setup_v1.14.0.exe](https://github.com/sudoNks/Lyxel/releases/download/v1.14.0/LyXel_Setup_v1.14.0.exe) · [.zip](https://github.com/sudoNks/Lyxel/releases/download/v1.14.0/LyXel_Setup_v1.14.0.zip) |
+| Linux x64 (sesión X11), para Android | [lyxel-v2.1.1-linux-x64.tar.gz](https://github.com/sudoNks/Lyxel/releases/download/linux-v2.1.1/lyxel-v2.1.1-linux-x64.tar.gz) |
 
-En un equipo de 32 bits, activa **Compatibilidad x86** en Inicio después de instalar. Los hashes SHA-256 están en [SHA256SUMS.txt](https://github.com/sudoNks/Lyxel/releases/download/v1.12.0/SHA256SUMS.txt) para Windows y en [SHA256SUMS.txt](https://github.com/sudoNks/Lyxel/releases/download/linux-v2.1.1/SHA256SUMS.txt) para Linux.
+Para Android en un equipo de 32 bits, activa **Compatibilidad x86** en Inicio después de instalar. Los hashes SHA-256 están en [SHA256SUMS.txt](https://github.com/sudoNks/Lyxel/releases/download/v1.14.0/SHA256SUMS.txt) para Windows y en [SHA256SUMS.txt](https://github.com/sudoNks/Lyxel/releases/download/linux-v2.1.1/SHA256SUMS.txt) para Linux.
 
 Todas las versiones: [Releases](https://github.com/sudoNks/Lyxel/releases)
 
 ## Primeros pasos
+
+### Con iPhone
+
+1. En Windows de 64 bits, instala **Dispositivos Apple** desde la Microsoft Store y activa el **Modo desarrollador** del iPhone.
+2. Conecta el iPhone por cable, desbloquéalo y toca **Confiar**. En Inicio elige **iPhone**.
+3. En Video y Audio usa **New** en iOS 27 o más nuevo, o **Legacy** en iOS 17.4 a 26 (pulsa **Preparar esta PC** si LyXel te lo pide). Pulsa **Iniciar**, o entra al **Mapeador** con el perfil **LX Mapper**.
+
+### Con Android
 
 1. En el teléfono, entra a Ajustes > Acerca del teléfono y toca 7 veces **Número de compilación**. Luego, en **Opciones de desarrollador**, activa **Depuración USB**. En Xiaomi activa también **Depuración USB (ajustes de seguridad)**.
 2. Conecta el cable y acepta el permiso en el teléfono (marca **Permitir siempre**).
@@ -217,16 +234,18 @@ bash ~/.local/opt/lyxel/instalar.sh --quitar-regla
 
 ## Requisitos
 
-- **PC con Windows:** Windows 10 u 11, de 64 o 32 bits.
+- **PC con Windows:** Windows 10 u 11. Para iPhone, de 64 bits; para Android, de 64 o 32 bits.
 - **PC con Linux:** x64 con sesión X11 (Ubuntu 22.04+, Linux Mint 21+, Debian 12+, Fedora, Arch y derivadas).
-- **Teléfono:** Android 11 o superior (recomendado 13 o más) con la depuración USB activada. Cable USB para la primera conexión; después puedes conectarte sin cable.
+- **iPhone:** iOS 17.4 o más nuevo, con el Modo desarrollador activado. Modo New en iOS 27 o más nuevo y modo Legacy en iOS 17.4 a 26 por cable USB. Requiere Dispositivos Apple de la Microsoft Store.
+- **Android:** Android 11 o superior (recomendado 13 o más) con la depuración USB activada. Cable USB para la primera conexión; después puedes conectarte sin cable.
 
-scrcpy y ADB vienen incluidos en las dos ediciones.
+scrcpy y ADB vienen incluidos en las dos ediciones; lo que usa el iPhone viene en la de Windows.
 
 ## Historial de versiones
 
 | Versión | Qué trae | Enlace |
 |---|---|---|
+| 1.14.0 | iPhone en Windows de 64 bits (modos New y Legacy, audio en la PC y Mapeador de hasta 5 dedos), interfaz nueva y Mapeador de Android mejorado | [Descargar](https://github.com/sudoNks/Lyxel/releases/tag/v1.14.0) |
 | 1.12.0 | Te pregunta cómo vas a jugar al crear tus perfiles, lee bien el refresco del teléfono y avisa al apagar la pantalla | [Descargar](https://github.com/sudoNks/Lyxel/releases/tag/v1.12.0) |
 | 1.11.0 | Tres perfiles a tu medida, chat en el Mapeador, joystick más firme, avisos más claros y navegación nueva | [Descargar](https://github.com/sudoNks/Lyxel/releases/tag/v1.11.0) |
 | Linux 2.1.1 | Arreglo: el espejo ya arranca en Ubuntu, Linux Mint, Debian y Fedora | [Descargar](https://github.com/sudoNks/Lyxel/releases/tag/linux-v2.1.1) |
@@ -274,11 +293,11 @@ Comparte tus perfiles, reporta errores y propón ideas en [Discord](https://disc
 
 ## Créditos y licencias
 
-LyXel incluye componentes de otros autores, cada uno con su licencia: [scrcpy](https://github.com/Genymobile/scrcpy) de Genymobile (Apache 2.0, versión modificada), Android SDK Platform-Tools de Google (Apache 2.0), FFmpeg y libusb (LGPL 2.1 o posterior), SDL3 y zlib (zlib), dav1d (BSD 2-Clause), winpthreads, WPF-UI con Fluent UI System Icons, CommunityToolkit.Mvvm, ini-parser, .NET y, en la edición para Linux, Avalonia (MIT), y la fuente Inter (SIL Open Font License 1.1).
+LyXel incluye componentes de otros autores, cada uno con su licencia: [scrcpy](https://github.com/Genymobile/scrcpy) de Genymobile (Apache 2.0, versión modificada), Android SDK Platform-Tools de Google (Apache 2.0), FFmpeg y libusb (LGPL 2.1 o posterior), SDL3 y zlib (zlib), dav1d (BSD 2-Clause), winpthreads, WPF-UI con Fluent UI System Icons, CommunityToolkit.Mvvm, ini-parser, .NET y, en la edición para Linux, Avalonia (MIT); para iPhone en Windows, [pymobiledevice3](https://github.com/doronz88/pymobiledevice3) (GPL 3.0), Python (licencia PSF) y quicktime_video_hack (MIT); y la fuente Inter (SIL Open Font License 1.1).
 
 El robot de Android se reproduce o modifica a partir de trabajo creado y compartido por Google, y se usa según los términos de la licencia [Creative Commons Atribución 3.0](https://creativecommons.org/licenses/by/3.0/deed.es).
 
-Android es una marca de Google LLC. Free Fire es una marca de Garena. BlueStacks y MSI App Player pertenecen a sus respectivos dueños. LyXel es un proyecto independiente de [@sudoNks](https://github.com/sudoNks) y no está afiliado a ninguno de ellos.
+Android es una marca de Google LLC. iPhone e iOS son marcas de Apple Inc. Windows y Microsoft Store son marcas de Microsoft. Free Fire es una marca de Garena. BlueStacks y MSI App Player pertenecen a sus respectivos dueños. LyXel es un proyecto independiente de [@sudoNks](https://github.com/sudoNks) y no está afiliado a ninguno de ellos.
 
 ## Licencia
 
