@@ -68,7 +68,7 @@
     .apartado .acordeon { max-width: 860px; }
     .apartado .acordeon details p { color: var(--texto-suave); }
     .aviso-corto { max-width: 860px; color: var(--texto-suave); }
-    .aviso-corto + .enlace-flecha { margin-top: 14px; }
+    .aviso-corto + .aviso-corto { margin-top: 12px; }
     .tienda code { font-family: var(--mono); font-size: 0.9em; color: var(--rosa-claro); }
     @media (max-width: 980px) {
       .tienda-hero-in, .como { grid-template-columns: 1fr; }
@@ -79,7 +79,6 @@
 <body class="tienda">
   <svg class="sprite" aria-hidden="true" focusable="false">
     <defs>
-      <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
       <symbol id="i-si" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
       <symbol id="i-no" viewBox="0 0 24 24"><path d="M7 12h10"/></symbol>
       <symbol id="i-discord" viewBox="0 0 24 24"><path class="relleno" d="M20.3 4.4A18 18 0 0 0 15.9 3l-.3.6a13 13 0 0 1 3.9 1.6 15 15 0 0 0-13 0A13 13 0 0 1 10.4 3l-.3-.6a18 18 0 0 0-4.4 1.4C3 8 2.3 11.5 2.6 15a18 18 0 0 0 4.7 2.4l.7-1.2a11 11 0 0 1-1.8-.9l.4-.3a13 13 0 0 0 11.2 0l.4.3a11 11 0 0 1-1.8.9l.7 1.2A18 18 0 0 0 21.4 15c.4-4-.6-7.4-1.1-10.6zM9 13.2c-.7 0-1.3-.7-1.3-1.5S8.3 10.2 9 10.2s1.3.7 1.3 1.5-.6 1.5-1.3 1.5zm6 0c-.7 0-1.3-.7-1.3-1.5s.6-1.5 1.3-1.5 1.3.7 1.3 1.5-.6 1.5-1.3 1.5z"/></symbol>
@@ -216,7 +215,7 @@
         <div class="como">
           <ol class="pasos">
             <li><span>1</span><div><strong>Abre tu pedido</strong>Entra al Discord de LyXel, ve al canal «【λ】pedir-lambda» y elige tu plan. El bot abre un hilo privado solo para ti.</div></li>
-            <li><span>2</span><div><strong>Llena tu hoja de pedido</strong>El bot te da el enlace con tu número de pedido. Ahí eliges lo de tu tema y aceptas las condiciones.</div></li>
+            <li><span>2</span><div><strong>Llena tu hoja de pedido</strong>El bot te da el enlace con tu número de pedido. Ahí eliges lo de tu tema, lees el aviso de privacidad y aceptas las condiciones.</div></li>
             <li><span>3</span><div><strong>Paga</strong>Con tarjeta por Mercado Pago o con Binance Pay.</div></li>
             <li><span>4</span><div><strong>Revisa tu muestra</strong>En máximo 5 días hábiles te mando una imagen de cómo queda.</div></li>
             <li><span>5</span><div><strong>Recibe tu tema</strong>Pagas lo que falte y te llega tu archivo <code>.lyxtema</code>, listo para tu LyXel.</div></li>
@@ -303,8 +302,8 @@
           <p class="etiqueta">Privacidad</p>
           <h2 id="privacidad-titulo">Tus datos.</h2>
         </header>
-        <p class="aviso-corto">Daniel Alejandro Méndez Sánchez es responsable de los datos que das al pedir: tu ID y usuario de Discord, correo, nombre, país, lo que pidas para tu tema, el código de tu equipo y los datos de tus pagos (no los de tu tarjeta). Los usamos solo para hacer, cobrar y entregar tu tema, y para la garantía; no para publicidad. Para limitar su uso o pedir que se borren, escribe a danmendezsa@gmail.com.</p>
-        <a class="enlace-flecha" href="privacidad.html">Aviso de privacidad completo<svg class="ico ico-trazo" aria-hidden="true"><use href="#i-flecha"/></svg></a>
+        <p class="aviso-corto">Al pedir usamos tu ID y usuario de Discord, tu correo, nombre y país, lo que pidas para tu tema, el código de tu equipo y los datos de tus pagos (no los de tu tarjeta). Solo sirven para hacer, cobrar y entregar tu tema, y para la garantía; no para publicidad. Se guardan un año y luego se borran.</p>
+        <p class="aviso-corto">Compres desde México o desde otro país, el aviso de privacidad completo, con quién es responsable y cómo pedir que tus datos se corrijan o se borren, viene en tu hoja de pedido, antes de que aceptes las condiciones.</p>
       </div>
     </section>
   </main>
@@ -319,7 +318,7 @@
         <a href="../index.html">LyXel</a>
         <a href="https://discord.gg/CU5quVNyun" target="_blank" rel="noopener">Discord</a>
         <a href="#condiciones">Condiciones</a>
-        <a href="privacidad.html">Aviso de privacidad</a>
+        <a href="#privacidad">Tus datos</a>
         <a href="../privacidad.html">Privacidad de LyXel</a>
       </nav>
       <p class="pie-autor">© 2026 @nks_array</p>
