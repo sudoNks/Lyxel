@@ -302,4 +302,4 @@ Android es una marca de Google LLC. iPhone e iOS son marcas de Apple Inc. Window
 
 ## Licencia
 
-LyXel es freeware: gratis para uso personal y no comercial. Su código es propietario y no es de código abierto. Los términos completos están en [LICENSE](LICENSE) (versión 1.0, vigente desde el 7 de noviembre de 2026). Qué usa LyXel de tu teléfono y cómo se protege: [Privacidad y seguridad](https://sudonks.github.io/Lyxel/privacidad.html).
+LyXel es freeware: gratis para uso personal y no comercial. Su código es propietario y no es de código abierto. Puedes mostrarlo en videos y directos, incluso monetizados, si enlazas solo a los sitios oficiales y das crédito (apartado 8). Los términos completos están en [LICENSE](LICENSE) (versión 1.1, vigente desde el 20 de diciembre de 2026). Qué usa LyXel de tu teléfono y cómo se protege: [Privacidad y seguridad](https://sudonks.github.io/Lyxel/privacidad.html).
