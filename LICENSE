@@ -1,115 +1,210 @@
-LYXEL FREEWARE LICENSE
-Version 1.0 | Effective November 7, 2026
+LYXEL | LICENCIA DE USO GRATUITO / FREEWARE LICENSE
+Versión / Version 1.1
+Vigencia / Effective date  20 de diciembre de 2026 / December 20, 2026
+D. R. © 2026 sudoNks (@nks_array)
+Puebla, México
+Contacto / Contact  lyxelstore@gmail.com
+Todos los derechos reservados. All rights reserved.
 
-Copyright © 2026 sudoNks (@nks_array). All rights reserved.
+ESPAÑOL
 
+1. Titularidad
 
-1. OWNERSHIP
+El titular identificado en el encabezado otorga esta licencia. LyXel es una aplicación propietaria desarrollada por sudoNks. El titular conserva sus derechos sobre el código fuente y compilado, los diseños originales de interfaz, los recursos gráficos, la documentación y los demás materiales propios protegidos. Los componentes de terceros se rigen por el apartado 7.
 
-LyXel is proprietary software developed and maintained by sudoNks (@nks_array).
+2. Gratuidad y aceptación
 
-All original components of LyXel, including its proprietary source code, compiled code, user interface designs, graphical assets, original documentation, and other copyrightable materials, remain the intellectual property of the LyXel rights holder.
+La aplicación base es gratuita y su código propio es cerrado. El titular se reserva los derechos que no concede expresamente. Lee y conserva esta licencia. Al instalar o usar LyXel aceptas sus condiciones; si no estás de acuerdo, no lo instales ni lo uses.
 
+3. Permiso de uso
 
-2. FREEWARE, NOT OPEN SOURCE
+El titular te concede una licencia gratuita, no exclusiva e intransferible para instalar, ejecutar y actualizar LyXel en dispositivos que tengas autorización de usar, con fines personales, lícitos y no comerciales. Puedes realizar las copias técnicas necesarias para ese uso y conservar una copia de respaldo para sustituir una copia legítima dañada o perdida.
 
-LyXel is distributed as freeware, not as open-source software. Free access to the application does not grant ownership of its source code or other intellectual property.
+Puedes utilizar las funciones de configuración, mapeo y personalización previstas en la aplicación. El apartado 8 autoriza ciertos usos monetizados. Cualquier otro uso comercial requiere autorización previa por escrito. La licencia se mantiene vigente hasta su terminación conforme al apartado 13.
 
-All rights not expressly granted under this license are reserved.
+4. Restricciones
 
+Salvo autorización expresa por escrito, permiso de esta licencia o derechos que la ley no permita excluir, no puedes realizar las siguientes acciones respecto de los componentes propios de LyXel.
 
-3. LICENSE GRANT
+a) Copiar, modificar, adaptar, traducir o crear obras derivadas.
+b) Aplicar ingeniería inversa, descompilar, desensamblar o intentar reconstruir el código fuente o la implementación interna.
+c) Extraer o reutilizar en otros productos recursos gráficos, diseños de interfaz u otros elementos protegidos.
+d) Redistribuir, alojar para descarga, reempaquetar, sublicenciar, alquilar o vender el programa o copias del mismo, originales o modificadas.
+e) Eliminar, alterar u ocultar avisos de autoría, titularidad o licencia.
+f) Falsear la autoría, procedencia, afiliación o carácter oficial de una versión.
+g) Eludir medidas tecnológicas de protección en contravención de la ley aplicable.
 
-The author grants users a limited, non-exclusive, non-transferable, revocable license to install and use LyXel free of charge for lawful personal, non-commercial purposes.
+5. Código fuente
 
-This license does not authorize redistribution, modification, sublicensing, resale, or commercial exploitation.
+Recibir un instalador, ejecutable, actualización o versión de prueba no concede acceso al código fuente propio ni autorización para publicarlo o distribuirlo. El acceso que el titular conceda por separado se regirá por el acuerdo escrito correspondiente.
 
-Commercial use or other uses outside this permission require prior written authorization from the author.
+6. Distribución oficial y versiones de prueba
 
+Puedes compartir enlaces a descargas públicas oficiales. Para alojar o distribuir por tu cuenta los instaladores o binarios propios necesitas autorización escrita.
 
-4. RESTRICTIONS
+Las versiones privadas de desarrollo, vista previa o prueba se reservan a sus destinatarios autorizados. Sin permiso escrito, no compartas esas versiones, sus enlaces privados ni sus credenciales de acceso. Las condiciones adicionales de prueba solo se aplican si las aceptas. Una beta publicada oficialmente para el público se rige por las reglas de distribución pública.
 
-Unless expressly authorized in writing by the author, users may not:
+7. Componentes de terceros
 
-  a) Copy, modify, adapt, translate, or create derivative works from LyXel's proprietary software or protected materials.
-  b) Reverse engineer, decompile, or disassemble LyXel's proprietary components to reconstruct its source code, except where permitted by applicable law.
-  c) Extract, reproduce, or incorporate protected graphical assets, original interface designs, or other protected materials into competing or unrelated software.
-  d) Redistribute, republish, repackage, mirror, sublicense, rent, or sell LyXel, whether in its original or modified form.
-  e) Remove, alter, or conceal copyright notices, authorship information, or proprietary notices.
-  f) Misrepresent the authorship, origin, affiliation, or official status of LyXel or its proprietary components.
-  g) Circumvent technical protection measures in violation of applicable law.
+LyXel incluye componentes de terceros, como scrcpy (Apache 2.0) y el puente del iPhone (GPL-3.0). La lista completa y sus licencias están en la carpeta Licencias de tu instalación.
 
-These restrictions do not override rights or exceptions that cannot legally be excluded.
+Cada componente de terceros conserva sus avisos y su propia licencia. Consulta los textos y avisos correspondientes a tu distribución. Esta licencia no limita los derechos que esas licencias te conceden, incluidos los de modificación y redistribución cuando procedan.
 
+8. Creación de contenido y transmisiones
 
-5. SOURCE CODE
+Puedes mostrar versiones públicas de LyXel en capturas, tutoriales, reseñas, gameplays y directos, y monetizar ese contenido con anuncios, patrocinios o donaciones, siempre que:
 
-LyXel's proprietary source code is not publicly distributed or licensed for modification.
+a) Si indicas dónde descargarlo, enlaces de forma directa solo a los sitios oficiales: la página oficial (https://sudonks.github.io/Lyxel/), el repositorio https://github.com/sudoNks/Lyxel, el canal oficial del autor o la invitación oficial al servidor de Discord de LyXel (https://discord.gg/CU5quVNyun). No uses acortadores con anuncios, páginas intermedias, encuestas, descargas adicionales ni instaladores resubidos.
+b) Des crédito en la descripción o en un lugar visible del video o directo, con el nombre de la aplicación y el alias o canal oficial del autor.
+c) No afirmes ni des a entender que eres el autor, el propietario o un canal oficial, ni que el titular te patrocina o respalda.
+d) No cobres por el acceso, el enlace, la descarga o la instalación de LyXel, ni los condiciones a pagos, anuncios, registros o suscripciones de cualquier tipo.
 
-Receiving an executable, installer, update, development build, or beta version does not grant access to or permission to reproduce, publish, modify, or redistribute the proprietary source code.
+Si eres beta tester autorizado, puedes mostrar las versiones de prueba en tus videos y directos con las mismas condiciones, siempre que no compartas el instalador, sus enlaces privados ni sus accesos, y respetes lo que el titular indique para cada prueba.
 
-Any source code provided separately under an express written confidentiality agreement remains subject to that agreement.
+Este permiso aplica solo mientras se cumplan estas condiciones. Si no se cumplen, el titular puede pedir que se corrija o retire el enlace o el contenido y reportarlo a la plataforma donde se publique. Este permiso no autoriza a distribuir el programa ni sus recursos por separado. Los derechos sobre juegos, música y otros contenidos ajenos corresponden a sus titulares.
 
+9. Personalizaciones opcionales de pago
 
-6. OFFICIAL DISTRIBUTION AND PRE-RELEASE VERSIONS
+El uso de la aplicación base no requiere comprar temas, recursos visuales ni servicios de personalización. Los términos de cada pedido deben indicar antes del pago el precio, el alcance, la entrega, la compatibilidad, los derechos de uso y las condiciones de cancelación y reembolso.
 
-Official versions of LyXel are distributed through channels authorized by the author.
+Salvo acuerdo escrito distinto, puedes aplicar la personalización adquirida a tu propia instalación y mostrarla conforme al apartado 8. No puedes revender ni compartir los archivos entregados que sean propiedad del titular. Conservas tus derechos sobre los materiales que aportes. La compra no transfiere la titularidad de LyXel ni da acceso a su código fuente.
 
-Third parties may share links to official download locations but may not independently host, redistribute, repackage, or distribute LyXel installers or binaries without written permission.
+10. Juegos, plataformas y cuentas
 
-Development, preview, and beta versions are intended exclusively for authorized recipients and remain subject to this license and any additional testing conditions communicated by the author.
+Antes de usar el mapeador, la duplicación de pantalla o el control remoto, revisa las reglas del juego o servicio correspondiente. Una función disponible en LyXel puede estar prohibida por una plataforma. Su uso puede dar lugar a restricciones, suspensiones o cierres de cuenta. El titular no garantiza que los sistemas antitrampas acepten esas funciones ni que una cuenta quede libre de sanciones.
 
+11. Garantías
 
-7. THIRD-PARTY SOFTWARE
+La aplicación gratuita se ofrece en su estado actual. El titular no garantiza funcionamiento ininterrumpido, ausencia de errores ni compatibilidad con todos los dispositivos, versiones de sistema operativo o servicios. Se mantienen las garantías legales y los compromisos expresos de cada pedido.
 
-LyXel uses third-party technologies, including scrcpy, developed by Genymobile and contributors. scrcpy is licensed under the Apache License, Version 2.0:
-https://www.apache.org/licenses/LICENSE-2.0
+12. Responsabilidad
 
-scrcpy and other third-party components remain subject to their respective copyright notices and licenses. Their notices and license texts are included with LyXel.
+Cada parte responde por los daños que le sean imputables conforme a la ley aplicable. Las plataformas externas deciden las sanciones que aplican a las cuentas. Esta licencia no exime al titular de responsabilidad por sus propios actos u omisiones ni traslada esa responsabilidad al usuario. Se conservan los derechos y recursos legales irrenunciables del consumidor.
 
-This LyXel license applies only to the proprietary components and materials owned or lawfully controlled by the LyXel rights holder. It does not replace, restrict, or supersede the licenses of third-party software.
+13. Terminación
 
-Users retain all rights granted by the applicable third-party licenses.
+Puedes terminar esta licencia dejando de usar LyXel y eliminando tus copias de los componentes propios. El titular puede darla por terminada mediante aviso escrito que identifique un incumplimiento sustancial, sujeto a los plazos y oportunidades de subsanación exigidos por la ley.
 
+Al terminar la licencia, deja de usar los componentes propios y elimina sus copias, incluida la de respaldo, salvo obligación legal de conservación. La terminación no extingue licencias independientes de terceros ni derechos adquiridos conforme a los términos de un pedido.
 
-8. DISCLAIMER OF WARRANTY
+14. Protección de la propiedad intelectual
 
-LyXel is provided free of charge on an "AS IS" basis, without warranties of any kind, express or implied, to the maximum extent permitted by applicable law.
+Los materiales originales protegibles de LyXel están sujetos a la legislación aplicable, incluida la Ley Federal del Derecho de Autor de México, en particular sus artículos 5, 13, 101, 102, 105, 106 y 111, según corresponda. El titular puede ejercer las acciones legales disponibles frente a infracciones. Esta licencia no concede exclusividad sobre ideas no protegidas, funciones genéricas o implementaciones desarrolladas de forma independiente.
 
-The author does not guarantee uninterrupted operation, compatibility with every device, or freedom from errors.
+15. Cambios de licencia
 
-Nothing in this section excludes responsibilities or user rights that cannot lawfully be excluded.
+El titular puede ofrecer versiones futuras de LyXel con términos revisados. Podrás consultarlos antes de aceptarlos. La publicación de nuevos términos no modifica por sí sola la licencia de una versión ya aceptada ni las condiciones de pedidos anteriores.
 
+16. Validez parcial
 
-9. TERMINATION
+Si alguna disposición resulta inválida o inaplicable, las demás seguirán vigentes en la medida permitida por la ley.
 
-The permission to use LyXel may terminate if the user materially violates this license.
+17. Permisos y contacto
 
-Upon termination, the user must cease unauthorized use and remove unauthorized copies of LyXel's proprietary components, subject to applicable law.
+Para solicitar autorización de distribución, integración, uso comercial u otros permisos, utiliza el correo del encabezado. La autorización debe constar expresamente por escrito e identificar el uso permitido.
 
-Termination does not affect independently granted third-party software licenses.
+18. Ley aplicable
 
-
-10. INTELLECTUAL PROPERTY PROTECTION
-
-LyXel's original copyrightable materials are protected under applicable intellectual property laws, including the Mexican Federal Copyright Law (Ley Federal del Derecho de Autor). Relevant provisions include Articles 5, 13, 101, 102, 106, and 111.
-
-The rights holder reserves the right to pursue legally available remedies against unauthorized reproduction, distribution, adaptation, or other infringement of protected LyXel materials.
-
-Nothing in this license creates exclusive rights over unprotected ideas, generic functionality, or independently developed implementations.
-
-
-11. PERMISSIONS AND CONTACT
-
-Requests for redistribution, commercial licensing, integration, or other permissions must be submitted to the author through LyXel's official communication channels.
-
-Any additional authorization must be granted explicitly in writing.
-
-
-12. GOVERNING LAW
-
-This license shall be interpreted in accordance with applicable Mexican law, subject to mandatory legal protections and applicable conflict-of-laws rules.
+Esta licencia se interpreta conforme a las leyes mexicanas, con respeto a las normas imperativas, los derechos del consumidor y las reglas de conflicto de leyes aplicables. En caso de discrepancia entre idiomas, prevalece el texto en español en la medida permitida por la ley.
 
 
-Copyright © 2026 sudoNks (@nks_array). All rights reserved.
-LyXel is free to use under the conditions of this license. Its proprietary source code is not open source.
+ENGLISH
+
+1. Ownership
+
+The rights holder identified above grants this license. LyXel is proprietary software developed by sudoNks. The rights holder retains all rights in its proprietary source and compiled code, original interface designs, graphical assets, documentation and other protected materials. Section 7 covers third-party components.
+
+2. Freeware and acceptance
+
+The core application is free of charge and its proprietary code is closed source. The rights holder reserves all rights not expressly granted. Read and keep this license. By installing or using LyXel you accept its terms; if you do not agree, do not install or use it.
+
+3. License grant
+
+The rights holder grants you a free, non-exclusive, non-transferable license to install, run and update LyXel on devices you are authorized to use for lawful, personal, non-commercial purposes. You may make technical copies necessary for that use and keep one backup to replace a damaged or lost legitimate copy.
+
+You may use the application's built-in configuration, mapping and customization features. Section 8 permits certain monetized uses. All other commercial uses require prior written permission. This license continues until terminated under Section 13.
+
+4. Restrictions
+
+Except as expressly authorized in writing, permitted by this license or protected by rights that applicable law does not allow you to waive, you may not do any of the following with LyXel's proprietary components.
+
+a) Copy, modify, adapt, translate or create derivative works.
+b) Reverse engineer, decompile, disassemble or attempt to reconstruct the source code or internal implementation.
+c) Extract or reuse protected graphics, interface designs or other protected elements in other products.
+d) Redistribute, host for download, repackage, sublicense, rent or sell the software or copies of it, whether original or modified.
+e) Remove, alter or conceal authorship, ownership or license notices.
+f) Misrepresent the authorship, origin, affiliation or official status of a build.
+g) Circumvent technical protection measures in violation of applicable law.
+
+5. Source code
+
+Receiving an installer, executable, update or test build gives you no right to access, publish or distribute proprietary source code. Any access separately granted by the rights holder is governed by the corresponding written agreement.
+
+6. Official distribution and test builds
+
+You may share links to official public downloads. Hosting or independently distributing proprietary installers or binaries requires written permission.
+
+Private development, preview and test builds are reserved for authorized recipients. Do not share those builds, private links or access credentials without written permission. Additional testing terms apply only if you accept them. Official public betas follow the public distribution rules.
+
+7. Third-party components
+
+LyXel includes third-party components, such as scrcpy (Apache 2.0) and the iPhone bridge (GPL-3.0). The full list and their licenses are in the Licencias folder of your installation.
+
+Each third-party component retains its own notices and license. Refer to the license texts and notices for your distribution. This license does not restrict rights granted by those licenses, including modification and redistribution where permitted.
+
+8. Content creation and streaming
+
+You may show public versions of LyXel in screenshots, tutorials, reviews, gameplay videos and live streams, and monetize that content through ads, sponsorships or donations, provided that:
+
+a) If you say where to download it, you link directly and only to the official sites: the official page (https://sudonks.github.io/Lyxel/), the repository https://github.com/sudoNks/Lyxel, the author's official channel or the official invite to the LyXel Discord server (https://discord.gg/CU5quVNyun). Do not use ad-supported link shorteners, intermediate pages, surveys, extra downloads or re-uploaded installers.
+b) You give credit in the description or in a visible place of the video or stream, with the name of the application and the author's alias or official channel.
+c) You do not state or imply that you are the author, the owner or an official channel, or that the rights holder sponsors or endorses you.
+d) You do not charge for access to, links to, downloads of or installation of LyXel, or make them conditional on payments, ads, sign-ups or subscriptions of any kind.
+
+If you are an authorized beta tester, you may show test versions in your videos and live streams under the same conditions, as long as you do not share the installer, its private links or its access credentials, and you follow any instructions the rights holder gives for each test.
+
+This permission applies only while these conditions are met. Otherwise, the rights holder may request that the link or content be corrected or removed and report it to the platform where it is published. This permission does not authorize distributing the application or its assets separately. Rights to games, music and other third-party content belong to their respective owners.
+
+9. Optional paid customizations
+
+You do not need to purchase themes, visual assets or customization services to use the core application. Before payment, the terms of each order must specify the price, scope, delivery, compatibility, usage rights and cancellation and refund conditions.
+
+Unless otherwise agreed in writing, you may apply a purchased customization to your own installation and display it under Section 8. You may not resell or share delivered files owned by the rights holder. You retain your rights in materials you supply. A purchase does not transfer ownership of LyXel or grant access to its source code.
+
+10. Games, platforms and accounts
+
+Check the rules of each game or service before using input mapping, screen mirroring or remote control. A platform may prohibit features available in LyXel. Using them may lead to account restrictions, suspensions or bans. The rights holder does not guarantee that anti-cheat systems will accept those features or that your account will remain free of sanctions.
+
+11. Warranties
+
+The free application is provided as is. The rights holder does not guarantee uninterrupted or error-free operation or compatibility with every device, operating system version or service. Statutory warranties and express commitments made under individual orders remain in effect.
+
+12. Liability
+
+Each party is responsible for harm attributable to it under applicable law. External platforms decide which account sanctions to impose. This license does not release the rights holder from liability for its own acts or omissions or transfer that liability to you. Mandatory consumer rights and remedies remain in effect.
+
+13. Termination
+
+You may terminate this license by discontinuing use and deleting your copies of the proprietary components. The rights holder may terminate it by written notice identifying a material breach, subject to any legally required notice periods and opportunities to remedy the breach.
+
+Upon termination, stop using the proprietary components and delete all copies, including your backup, unless retention is legally required. Termination does not extinguish independent third-party licenses or rights acquired under an order.
+
+14. Intellectual property protection
+
+LyXel's original copyrightable materials are protected under applicable law, including Mexico's Federal Copyright Law (Ley Federal del Derecho de Autor), particularly Articles 5, 13, 101, 102, 105, 106 and 111, as applicable. The rights holder may pursue available legal remedies for infringement. This license creates no exclusive rights over unprotected ideas, generic functionality or independently developed implementations.
+
+15. License changes
+
+The rights holder may offer future releases under revised terms. You may review them before accepting. Publishing revised terms does not by itself change the license for a release you have already accepted or the terms of earlier orders.
+
+16. Severability
+
+If any provision is invalid or unenforceable, the remaining provisions continue in effect to the extent permitted by law.
+
+17. Permissions and contact
+
+Use the email address above to request permission for distribution, integration, commercial use or other purposes. Permission must be explicit, in writing and identify the authorized use.
+
+18. Governing law
+
+Mexican law governs interpretation of this license, subject to applicable mandatory protections, consumer rights and conflict-of-laws rules. If the language versions differ, the Spanish text prevails to the extent permitted by law.
