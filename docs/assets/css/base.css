@@ -212,3 +212,13 @@ p { color: var(--texto-suave); text-wrap: pretty; }
 @media (max-width: 640px) {
   :root { --margen: 16px; }
 }
+
+body {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+input, textarea, code, pre, kbd, a[href^="mailto:"], .se-copia, .se-copia * {
+  -webkit-user-select: text;
+  user-select: text;
+}
