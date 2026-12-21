@@ -698,6 +698,41 @@
 
 .descarga-pie { color: var(--texto-suave); font-size: 1rem; }
 
+.descarga-beta {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  margin-top: 18px;
+  border-style: dashed;
+}
+
+.descarga-beta-texto { display: grid; gap: 8px; max-width: 68ch; }
+
+.descarga-beta h3 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+
+.sello-beta {
+  padding: 3px 12px;
+  border: 1px solid rgba(228, 138, 162, 0.35);
+  border-radius: 999px;
+  color: var(--rosa-claro);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.descarga-beta .descarga-botones { align-items: center; margin-top: 0; }
+
+@media (max-width: 860px) {
+  .descarga-beta { flex-direction: column; align-items: flex-start; gap: 18px; }
+}
+
 .descarga code { white-space: normal; }
 
 .descarga-mascota {
