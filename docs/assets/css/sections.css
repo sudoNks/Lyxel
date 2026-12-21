@@ -43,6 +43,8 @@
 
 .hero-texto > :nth-child(5) { animation-delay: 0.32s; }
 
+.hero-texto > :nth-child(6) { animation-delay: 0.4s; }
+
 .hero h1 { margin: 22px 0 18px; }
 
 .hero-lead {
@@ -58,6 +60,8 @@
 }
 
 .hero-botones .btn-grande { min-width: 17.5rem; }
+
+.hero-video { margin-top: 20px; }
 
 .hero-datos {
   display: flex;
@@ -162,6 +166,20 @@
   margin-inline: auto;
 }
 
+.mapeador-par {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 18px;
+  max-width: 1080px;
+  margin: 18px auto 0;
+}
+
+.mapeador-par .ventana { display: flex; flex-direction: column; }
+
+.mapeador-par img { height: auto; }
+
+.mapeador-par figcaption { flex: 1; }
+
 .puntos {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -172,6 +190,7 @@
 .puntos li {
   display: grid;
   grid-template-columns: 46px 1fr;
+  align-content: start;
   gap: 4px 16px;
 }
 
@@ -441,6 +460,37 @@
 .video-portada:hover .video-boton,
 .video-portada:focus-visible .video-boton { transform: scale(1.07); }
 
+.video-capitulos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  max-width: 980px;
+  margin: 22px auto 0;
+}
+
+.video-capitulos a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 16px;
+  border: 1px solid var(--borde-fuerte);
+  border-radius: 999px;
+  background: var(--superficie-2);
+  color: var(--texto);
+  font-size: 1rem;
+  text-decoration: none;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.video-capitulos a:hover { border-color: var(--rosa-claro); background: rgba(200, 80, 110, 0.14); }
+
+.video-capitulos span {
+  color: var(--rosa-claro);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
 .seccion-descarga {
   background:
     radial-gradient(900px 520px at 50% 0%, rgba(110, 27, 55, 0.4), transparent 70%),
@@ -469,6 +519,8 @@
 }
 
 .telefono-iphone { border-color: rgba(200, 80, 110, 0.38); }
+
+.telefono .captura-16x10 img { aspect-ratio: 1600 / 767; }
 
 .telefono-cabeza {
   display: flex;
@@ -850,6 +902,8 @@
 }
 
 @media (max-width: 640px) {
+  .mapeador-par { grid-template-columns: 1fr; }
+
   .telefono,
   .android-resumen { padding: 22px; }
 
