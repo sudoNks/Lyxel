@@ -199,6 +199,8 @@
   text-align: center;
 }
 
+.encabezado-centro > p { text-wrap: balance; }
+
 .ventana {
   position: relative;
   overflow: hidden;
@@ -222,11 +224,6 @@
 .captura-16x10 img {
   aspect-ratio: 16 / 10;
   object-fit: cover;
-}
-
-.captura-completa img {
-  object-fit: contain;
-  background: #0b0a0b;
 }
 
 .captura-estado {

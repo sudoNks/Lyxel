@@ -18,7 +18,7 @@
 <p align="center">
   <a href="https://sudonks.github.io/Lyxel/">Sitio web</a> ·
   <a href="https://github.com/sudoNks/Lyxel/releases/latest">Descargar</a> ·
-  <a href="https://youtu.be/H6eybZFNbWQ">Video</a> ·
+  <a href="https://youtu.be/3gzNfIE4YTI">Video</a> ·
   <a href="https://discord.gg/CU5quVNyun">Discord</a> ·
   <a href="https://www.youtube.com/@Nks_v1">YouTube</a> ·
   <a href="https://ko-fi.com/nks_array">Ko-fi</a>
@@ -50,18 +50,20 @@ Antes se llamaba MobiladorSteX.
 
 Notas completas: [LyXel 1.14.1](https://github.com/sudoNks/Lyxel/releases/tag/v1.14.1).
 
-### Video de la 1.12
+### Video de la 1.14
 
 <p align="center">
-  <a href="https://youtu.be/H6eybZFNbWQ"><img src="docs/assets/img/video/portada-1.12.0.jpg" width="820" alt="Video de LyXel 1.12: perfiles, chat en el Mapeador y LyXel para Linux 2.1.1"></a>
+  <a href="https://youtu.be/3gzNfIE4YTI"><img src="docs/assets/img/video/portada-1.14.0.jpg" width="820" alt="Video de LyXel 1.14: ahora en iPhone, guía completa para Android y iPhone"></a>
 </p>
 
-Cómo LyXel arma tus perfiles, la pantalla dedicada, el joystick y la sensibilidad, el chat del juego sin salir del Mapeador y LyXel para Linux 2.1.1, paso a paso: [ver en YouTube](https://youtu.be/H6eybZFNbWQ).
+Cómo conectar tu iPhone, qué hacer si la PC no lo detecta, qué versión usar, el Mapeador, la barra lateral, la sensibilidad y lo nuevo en Android, paso a paso: [ver en YouTube](https://youtu.be/3gzNfIE4YTI) (11 min) o la [versión de 5 minutos](https://youtu.be/KgWHy73gzW0).
+
+Para LyXel en Linux y los perfiles: [video de la 1.12](https://youtu.be/H6eybZFNbWQ).
 
 ## Mapeador
 
 <p align="center">
-  <img src="docs/assets/img/capturas/iphone-mapeador-juego.webp" width="820" alt="Free Fire en un iPhone dentro de LyXel con los controles del perfil LX Mapper y la barra lateral">
+  <img src="docs/assets/img/capturas/editor-controles.webp" width="820" alt="Editor de controles de LyXel sobre Free Fire, con el panel para agregar controles y elegir perfil">
 </p>
 
 Pon controles encima del juego y úsalos con el teclado y el mouse. El juego corre en tu teléfono, con tu cuenta; la PC solo lo muestra y le manda tus teclas.
@@ -74,7 +76,7 @@ Pon controles encima del juego y úsalos con el teclado y el mouse. El juego cor
 - Con iPhone: hasta 5 dedos a la vez, perfiles aparte y el perfil de fábrica LX Mapper.
 
 <p align="center">
-  <img src="docs/assets/img/capturas/editor-controles.webp" width="820" alt="Editor de controles con la lista de controles para agregar">
+  <img src="docs/assets/img/capturas/iphone-mapeador-juego.webp" width="820" alt="Free Fire en un iPhone 13 mini con las teclas del Mapeador a la vista">
 </p>
 
 ### Importar desde BlueStacks o MSI (Android)
