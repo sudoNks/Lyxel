@@ -534,18 +534,28 @@
           </article>
         </div>
 
-        <article class="descarga descarga-beta revelar" id="descargar-beta">
-          <div class="descarga-beta-texto">
-            <h3>Prueba la beta <span class="sello-beta">1.15.0 beta 1 · Windows</span></h3>
-            <p>Lo nuevo antes de que salga: ajustes de imagen en vivo, tu propio cursor y cámara nueva con iPhone. Puede fallar.</p>
-            <p>Se instala encima de tu versión y conserva tus perfiles. Para regresar: Información → Actualizaciones → Estable.</p>
+        <article class="nightly revelar" id="nightly" aria-labelledby="nightly-titulo">
+          <span class="nightly-ancla" id="descargar-beta"></span>
+          <div class="nightly-cuerpo">
+            <div class="nightly-texto">
+              <p class="nightly-sello">LyXel Nightly</p>
+              <h3 id="nightly-titulo">Lo próximo de LyXel, sin esperar a la estable.</h3>
+              <p>Aquí salen las versiones en las que seguimos trabajando. Primero las prueban nuestros testers y, cuando van bien, llegan a Nightly. Aún pueden fallar.</p>
+              <div class="descarga-botones">
+                <a class="btn btn-primario" href="https://github.com/sudoNks/Lyxel/releases/download/v1.15.0_nightly4/LyXel_Setup_v1.15.0_nightly4.exe">
+                  <svg class="ico ico-trazo" aria-hidden="true"><use href="#i-descargar"/></svg>Descargar Nightly
+                </a>
+                <a class="enlace-flecha" href="https://github.com/sudoNks/Lyxel/releases/tag/v1.15.0_nightly4" target="_blank" rel="noopener">Qué trae la 1.15.0<svg class="ico ico-trazo" aria-hidden="true"><use href="#i-flecha"/></svg></a>
+              </div>
+              <p class="nightly-version">1.15.0 nightly · Windows 10 y 11</p>
+            </div>
+            <img class="nightly-mascota" src="assets/img/mascota/luna.webp" width="663" height="720" alt="" loading="lazy" decoding="async">
           </div>
-          <div class="descarga-botones">
-            <a class="btn btn-secundario" href="https://github.com/sudoNks/Lyxel/releases/download/v1.15.0_beta1/LyXel_Setup_v1.15.0_beta1.exe">
-              <svg class="ico ico-trazo" aria-hidden="true"><use href="#i-descargar"/></svg>Descargar beta
-            </a>
-            <a class="enlace-flecha" href="https://github.com/sudoNks/Lyxel/releases/tag/v1.15.0_beta1" target="_blank" rel="noopener">Qué trae<svg class="ico ico-trazo" aria-hidden="true"><use href="#i-flecha"/></svg></a>
-          </div>
+          <ol class="nightly-pasos">
+            <li><strong>Instálala una vez</strong>Va encima de tu versión y conserva tus perfiles.</li>
+            <li><strong>Recibe las siguientes</strong>LyXel te avisa y se actualiza desde la propia app.</li>
+            <li><strong>Regresa cuando quieras</strong>En Información → Actualizaciones, elige Estable.</li>
+          </ol>
         </article>
 
         <div class="primeros-pasos revelar" id="pasos-iphone">
@@ -649,7 +659,7 @@
           <p>Todas siguen disponibles en GitHub.</p>
         </header>
         <ul class="versiones revelar">
-          <li><span class="v">1.15.0 beta 1</span><span class="tipo">Beta</span><span class="desc">Ajustes de imagen en vivo, tu propio cursor, cámara y disparo nuevos con iPhone y canal para recibir betas desde LyXel.</span><a href="https://github.com/sudoNks/Lyxel/releases/tag/v1.15.0_beta1">Descargar</a></li>
+          <li><span class="v">1.15.0 nightly</span><span class="tipo">Nightly</span><span class="desc">Audio en la PC, el teléfono o los dos; Mobile Legends en el Mapeador, cámara nueva con iPhone, imagen en vivo y tu propio cursor.</span><a href="https://github.com/sudoNks/Lyxel/releases/tag/v1.15.0_nightly4">Descargar</a></li>
           <li class="version-actual"><span class="v">1.14.1</span><span class="tipo tipo-nueva">Nueva</span><span class="desc">Mapeador con iPhone: la cámara gira sin trabarse, se apoya siempre en el mismo punto y la mira ya no se frena al disparar.</span><a href="https://github.com/sudoNks/Lyxel/releases/tag/v1.14.1">Descargar</a></li>
           <li><span class="v">1.14.0</span><span class="tipo">Estable</span><span class="desc">Soporte público de iPhone en Windows de 64 bits: modos New y Legacy, «Preparar esta PC», audio en la PC y Mapeador de hasta 5 dedos con LX Mapper.</span><a href="https://github.com/sudoNks/Lyxel/releases/tag/v1.14.0">Descargar</a></li>
           <li class="version-actual"><span class="v">Linux 2.1.1</span><span class="tipo tipo-nueva">Linux</span><span class="desc">Arreglo: el espejo ya arranca en Ubuntu, Linux Mint, Debian y Fedora.</span><a href="https://github.com/sudoNks/Lyxel/releases/tag/linux-v2.1.1">Descargar</a></li>
