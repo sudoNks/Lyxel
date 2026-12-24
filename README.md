@@ -133,7 +133,7 @@ También trae optimización del teléfono Android (caché, procesos y ajustes pa
 
 Para Android en un equipo de 32 bits, activa **Compatibilidad x86** en Inicio después de instalar. Los hashes SHA-256 están en [SHA256SUMS.txt](https://github.com/sudoNks/Lyxel/releases/download/v1.14.1/SHA256SUMS.txt) para Windows y en [SHA256SUMS.txt](https://github.com/sudoNks/Lyxel/releases/download/linux-v2.1.1/SHA256SUMS.txt) para Linux.
 
-**LyXel Nightly (Windows):** la [1.15.0 nightly](https://github.com/sudoNks/Lyxel/releases/tag/v1.15.0_nightly4) trae lo próximo de LyXel, ya probado por los testers; aún puede fallar. Se instala encima de tu versión y las siguientes te llegan desde la app. Para regresar: **Información > Actualizaciones > Estable**.
+**LyXel Nightly (Windows):** la [1.15.0 nightly](https://github.com/sudoNks/Lyxel/releases/tag/v1.15.0_nightly5) trae lo próximo de LyXel, ya probado por los testers; aún puede fallar. Se instala encima de tu versión y las siguientes te llegan desde la app. Para regresar: **Información > Actualizaciones > Estable**.
 
 Todas las versiones: [Releases](https://github.com/sudoNks/Lyxel/releases)
 
@@ -256,7 +256,7 @@ scrcpy y ADB vienen incluidos en las dos ediciones; lo que usa el iPhone viene e
 
 | Versión | Qué trae | Enlace |
 |---|---|---|
-| 1.15.0 nightly | Nightly: audio en la PC, el teléfono o los dos, Mobile Legends en el Mapeador, cámara nueva con iPhone, imagen en vivo y tu propio cursor | [Descargar](https://github.com/sudoNks/Lyxel/releases/tag/v1.15.0_nightly4) |
+| 1.15.0 nightly | Nightly: audio en la PC, el teléfono o los dos, Mobile Legends en el Mapeador, cámara nueva con iPhone, imagen en vivo y tu propio cursor | [Descargar](https://github.com/sudoNks/Lyxel/releases/tag/v1.15.0_nightly5) |
 | 1.14.1 | Mapeador con iPhone: la cámara gira sin trabarse, se apoya siempre en el mismo punto y la mira ya no se frena al disparar | [Descargar](https://github.com/sudoNks/Lyxel/releases/tag/v1.14.1) |
 | 1.14.0 | iPhone en Windows de 64 bits (modos New y Legacy, audio en la PC y Mapeador de hasta 5 dedos), interfaz nueva y Mapeador de Android mejorado | [Descargar](https://github.com/sudoNks/Lyxel/releases/tag/v1.14.0) |
 | 1.12.0 | Te pregunta cómo vas a jugar al crear tus perfiles, lee bien el refresco del teléfono y avisa al apagar la pantalla | [Descargar](https://github.com/sudoNks/Lyxel/releases/tag/v1.12.0) |
