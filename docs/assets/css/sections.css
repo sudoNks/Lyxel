@@ -63,6 +63,25 @@
 
 .hero-video { margin-top: 20px; }
 
+.hero-gratis {
+  display: grid;
+  justify-items: start;
+  gap: 4px;
+  width: fit-content;
+  margin-top: 28px;
+  text-decoration: none;
+}
+
+.hero-gratis strong { color: var(--texto); font-size: 1.5rem; font-weight: 600; letter-spacing: -0.02em; line-height: 1.3; }
+
+.hero-gratis-nota { color: var(--texto-suave); transition: color 0.2s; }
+
+.hero-gratis-nota .ico { display: inline-block; width: 16px; height: 16px; vertical-align: -2px; color: var(--rosa-claro); transition: transform 0.2s; }
+
+.hero-gratis:hover .hero-gratis-nota { color: var(--texto); }
+
+.hero-gratis:hover .ico { transform: translateX(4px); }
+
 .hero-datos {
   display: flex;
   flex-wrap: wrap;
@@ -866,6 +885,77 @@
   box-shadow: 0 24px 40px rgba(0, 0, 0, 0.5);
 }
 
+.gratis-planes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 960px;
+  margin-inline: auto;
+}
+
+.gratis-plan {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(24px, 3vw, 36px);
+  border: 1px solid rgba(200, 80, 110, 0.45);
+  border-radius: 24px;
+  background: radial-gradient(420px 260px at 0% 0%, rgba(154, 53, 82, 0.42), transparent 75%), var(--superficie);
+}
+
+.gratis-tema { border-color: var(--borde-fuerte); background: var(--superficie); }
+
+.gratis-plan h3 { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; min-height: 34px; }
+
+.gratis-plan h3 span {
+  padding: 3px 12px;
+  border: 1px solid var(--borde-fuerte);
+  border-radius: 999px;
+  color: var(--texto-suave);
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.gratis-precio {
+  display: grid;
+  gap: 6px;
+  margin: 10px 0 22px;
+  color: var(--texto);
+  font-size: clamp(1.7rem, 3vw, 2.2rem);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.gratis-precio small { color: var(--texto-suave); font-size: 1rem; font-weight: 500; }
+
+.gratis-plan ul { display: grid; gap: 12px; margin-bottom: 28px; padding: 0; list-style: none; }
+
+.gratis-plan li { display: flex; gap: 10px; }
+
+.gratis-plan li .ico { flex: none; width: 20px; height: 20px; margin-top: 3px; color: var(--rosa-claro); }
+
+.gratis-plan .btn { margin-top: auto; }
+
+.gratis-aviso {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 3vw, 32px);
+  max-width: 960px;
+  margin: 20px auto 0;
+  padding: clamp(20px, 3vw, 28px) clamp(22px, 3vw, 36px);
+  border: 1px solid var(--borde);
+  border-radius: 24px;
+  background: var(--fondo-alterno);
+}
+
+.gratis-aviso img { flex: none; width: 116px; }
+
+.gratis-aviso h3 { margin-bottom: 6px; }
+
+.gratis-aviso p + p { margin-top: 6px; }
+
+.gratis-aviso a { color: var(--rosa-claro); }
+
 .seccion-creditos {
   padding: clamp(44px, 6vw, 64px) 0;
   border-top: 1px solid var(--borde);
@@ -937,6 +1027,12 @@
 }
 
 @media (max-width: 640px) {
+  .gratis-planes { grid-template-columns: 1fr; }
+
+  .gratis-aviso { flex-direction: column; align-items: flex-start; }
+
+  .gratis-aviso img { width: 92px; }
+
   .mapeador-par { grid-template-columns: 1fr; }
 
   .telefono,

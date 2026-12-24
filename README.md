@@ -28,6 +28,13 @@
   <img src="docs/assets/img/capturas/iphone-inicio.webp" width="820" alt="Inicio de LyXel 1.14.0 con un iPhone conectado">
 </p>
 
+> [!IMPORTANT]
+> **Usar LyXel es gratis**, con todas sus funciones y actualizaciones. No pide claves, licencias por días ni pagos por mes.
+>
+> **Personalizarla es opcional.** [sudoNks](https://github.com/sudoNks), quien la creó, vende temas para Windows, de pago único y desde $99 MXN (6 USD), en la [tienda oficial](https://sudonks.github.io/Lyxel/tienda/).
+>
+> **¿Te cobraron por usar LyXel? Te estafaron.** Nadie tiene permiso de venderla, ni con otro nombre. Pide tu reembolso y descárgala gratis solo desde [este repositorio](https://github.com/sudoNks/Lyxel/releases/latest) o la [página oficial](https://sudonks.github.io/Lyxel/).
+
 ## Qué es LyXel
 
 LyXel es una aplicación gratuita para Windows y Linux que muestra la pantalla de tu teléfono en la computadora y te deja usarlo con el teclado y el mouse. Funciona con Android en Windows y Linux, y desde la 1.14.0 también con iPhone en Windows de 64 bits. Usa [scrcpy](https://github.com/Genymobile/scrcpy) como motor y le agrega una interfaz, un Mapeador para juegos, perfiles y herramientas para el teléfono, sin escribir comandos.
