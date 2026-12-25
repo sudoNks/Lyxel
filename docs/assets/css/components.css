@@ -686,7 +686,7 @@
 
 .visor-cerrar .ico { width: 20px; height: 20px; }
 
-@media (max-width: 960px) {
+@media (max-width: 1080px) {
   .nav-boton { display: grid; }
 
   .nav-menu {

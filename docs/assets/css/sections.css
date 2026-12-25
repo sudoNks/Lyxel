@@ -768,6 +768,22 @@
   pointer-events: none;
 }
 
+.nightly-canales {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--borde);
+}
+
+.nightly-canales > div { padding: 26px 32px 28px 44px; }
+
+.nightly-canales > div + div { border-left: 1px solid var(--borde); background: rgba(200, 80, 110, 0.1); }
+
+.nightly-canales h4 { margin-bottom: 6px; font-size: 1.2rem; font-weight: 700; }
+
+.nightly-canales p { max-width: 48ch; color: var(--texto); font-size: 1.0625rem; }
+
+.nightly-canales a { color: var(--rosa-claro); text-decoration: underline; text-underline-offset: 3px; }
+
 .nightly-pasos {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -787,7 +803,9 @@
   .nightly-cuerpo { grid-template-columns: 1fr; gap: 0; padding: 0 22px; }
   .nightly-texto { padding: 26px 0; }
   .nightly-mascota { order: -1; width: 240px; margin: 24px auto 0; }
-  .nightly-pasos { grid-template-columns: 1fr; }
+  .nightly-canales, .nightly-pasos { grid-template-columns: 1fr; }
+  .nightly-canales > div { padding: 20px 22px; }
+  .nightly-canales > div + div { border-top: 1px solid var(--borde); border-left: 0; }
   .nightly-pasos li, .nightly-pasos li:first-child { padding: 16px 22px; }
   .nightly-pasos li + li { border-top: 1px solid var(--borde); border-left: 0; }
 }
