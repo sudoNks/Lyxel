@@ -133,9 +133,25 @@ También trae optimización del teléfono Android (caché, procesos y ajustes pa
 
 Para Android en un equipo de 32 bits, activa **Compatibilidad x86** en Inicio después de instalar. Los hashes SHA-256 están en [SHA256SUMS.txt](https://github.com/sudoNks/Lyxel/releases/download/v1.14.1/SHA256SUMS.txt) para Windows y en [SHA256SUMS.txt](https://github.com/sudoNks/Lyxel/releases/download/linux-v2.1.1/SHA256SUMS.txt) para Linux.
 
-**LyXel Nightly (Windows):** la [1.15.0 nightly](https://github.com/sudoNks/Lyxel/releases/tag/v1.15.0_nightly5) trae lo próximo de LyXel, ya probado por los testers; aún puede fallar. Se instala encima de tu versión y las siguientes te llegan desde la app. Para regresar: **Información > Actualizaciones > Estable**.
+¿Quieres probar lo nuevo antes? Mira [LyXel Nightly](#lyxel-nightly).
 
 Todas las versiones: [Releases](https://github.com/sudoNks/Lyxel/releases)
+
+## LyXel Nightly
+
+<img align="right" width="170" src="docs/assets/img/mascota/luna.webp" alt="Mascota de LyXel en la luna">
+
+**Sé de los primeros en probar lo nuevo.** Nightly es el canal donde llegan primero las novedades de LyXel para Windows, mientras las seguimos desarrollando. Se actualiza más seguido que la estable y está abierto para todos.
+
+> **Pueden pasar cosas raras.** Nuestros testers la prueban antes, pero no es una versión terminada: algo puede fallar o cambiar de un día a otro. Si quieres jugar sin sorpresas, quédate en la estable.
+
+**[Descargar la 1.15.0 nightly](https://github.com/sudoNks/Lyxel/releases/download/v1.15.0_nightly5/LyXel_Setup_v1.15.0_nightly5.exe)** · [Qué trae](https://github.com/sudoNks/Lyxel/releases/tag/v1.15.0_nightly5)
+
+1. **Instálala una vez:** va encima de tu versión y conserva tus perfiles.
+2. **Recibe las siguientes:** LyXel te avisa y se actualiza desde la propia app.
+3. **Regresa cuando quieras:** en **Información > Actualizaciones**, elige **Estable**.
+
+¿Encontraste un fallo? Repórtalo en [Discord](https://discord.gg/CU5quVNyun): así ayudas a mejorar LyXel.
 
 ## Primeros pasos
 
