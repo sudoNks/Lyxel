@@ -771,30 +771,35 @@
 .nightly-canales {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  border-top: 1px solid var(--borde);
+  gap: 20px;
+  padding: 4px 44px 36px;
 }
 
-.nightly-canales > div { padding: 26px 32px 28px 44px; }
+.nightly-canal {
+  padding: 24px 26px 26px;
+  border: 1px solid var(--borde-fuerte);
+  border-radius: 16px;
+  background: #120c0f;
+}
 
-.nightly-canales > div + div { border-left: 1px solid var(--borde); background: rgba(200, 80, 110, 0.1); }
+.nightly-canal-luna { border-color: rgba(228, 138, 162, 0.5); background: #351320; }
 
-.nightly-canales h4 { margin-bottom: 6px; font-size: 1.2rem; font-weight: 700; }
+.nightly-canal h4 { margin-bottom: 8px; font-size: 1.25rem; font-weight: 700; }
 
-.nightly-canales p { max-width: 48ch; color: var(--texto); font-size: 1.0625rem; }
+.nightly-canal p { color: var(--texto); font-size: 1.0625rem; text-wrap: pretty; }
 
-.nightly-canales a { color: var(--rosa-claro); text-decoration: underline; text-underline-offset: 3px; }
+.nightly-canal a { color: var(--rosa-claro); text-decoration: underline; text-underline-offset: 3px; }
 
-.nightly-pasos {
+.nightly .nightly-pasos {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  border-top: 1px solid var(--borde);
+  gap: 20px;
+  margin: 0 44px;
+  padding: 26px 0 32px;
+  border-top: 1px solid var(--borde-fuerte);
 }
 
-.nightly-pasos li { padding: 22px 24px 26px; color: var(--texto-suave); font-size: 1rem; }
-
-.nightly-pasos li:first-child { padding-left: 44px; }
-
-.nightly-pasos li + li { border-left: 1px solid var(--borde); }
+.nightly-pasos li { color: var(--texto-suave); font-size: 1rem; }
 
 .nightly-pasos strong { display: block; margin-bottom: 4px; color: var(--texto); }
 
@@ -803,11 +808,10 @@
   .nightly-cuerpo { grid-template-columns: 1fr; gap: 0; padding: 0 22px; }
   .nightly-texto { padding: 26px 0; }
   .nightly-mascota { order: -1; width: 240px; margin: 24px auto 0; }
-  .nightly-canales, .nightly-pasos { grid-template-columns: 1fr; }
-  .nightly-canales > div { padding: 20px 22px; }
-  .nightly-canales > div + div { border-top: 1px solid var(--borde); border-left: 0; }
-  .nightly-pasos li, .nightly-pasos li:first-child { padding: 16px 22px; }
-  .nightly-pasos li + li { border-top: 1px solid var(--borde); border-left: 0; }
+  .nightly-canales, .nightly .nightly-pasos { grid-template-columns: 1fr; }
+  .nightly-canales { gap: 14px; padding: 0 22px 26px; }
+  .nightly-canal { padding: 20px; }
+  .nightly .nightly-pasos { margin: 0 22px; padding: 22px 0 26px; }
 }
 
 .descarga code { white-space: normal; }
